@@ -1,0 +1,39 @@
+{
+  "libraryName": "V-Books",
+  "tagline": "Turn the Page. Master the Skill. Get Results.",
+  "books": [
+    {
+      "id": "500-ai-commands",
+      "title": "The Ultimate 500 AI Commands",
+      "subtitle": "A Practical Handbook for Better Thinking, Smarter Decisions, Business Strategy & Personal Excellence",
+      "author": "Raghav B Joshi",
+      "category": "AI & Smart Workflows",
+      "pages": 594,
+      "featured": true,
+      "badge": "Flagship Edition",
+      "cover": "covers/500-ai-commands.jpg",
+      "url": "books/500-ai-commands/index.html",
+      "storageKey": "u500_flipbook_v1",
+      "isLocked": false,
+      "price": 199,
+      "pin": "500AI",
+      "purchaseUrl": "",
+      "tags": [
+        "AI",
+        "Prompts",
+        "Business",
+        "Decisions",
+        "Productivity"
+      ]
+    }
+  ],
+  "categories": [
+    "AI & Smart Workflows",
+    "Exam & Study Systems",
+    "Career & Youth Skills",
+    "Business & Sales Playbooks",
+    "Communication & English",
+    "Practical Life & Wisdom",
+    "Jyotish & Timing Guides"
+  ]
+}
