@@ -749,6 +749,26 @@
     .icon-btn .btn-lbl { display: none; }
   }
 
+
+  /* v3.0 True Kindle Dynamic Reflow — Strict Zero Vertical Scroll at ALL Font Sizes */
+  .page-body,
+  .page-body.allow-scroll {
+    overflow-y: hidden !important;
+    touch-action: pan-x !important;
+  }
+  .reflow-cont-hdr {
+    display: flex; justify-content: space-between; align-items: center;
+    font-family: var(--sans); font-size: 11px; font-weight: 800;
+    color: var(--amber); letter-spacing: 0.03em;
+    padding-bottom: 5px; margin-bottom: 7px;
+    border-bottom: 1px dashed var(--border);
+  }
+  .reflow-cont-cue {
+    margin-top: 8px; text-align: right;
+    font-family: var(--sans); font-size: 11px; font-weight: 800;
+    color: var(--amber); letter-spacing: 0.03em;
+  }
+
 </style>
 </head>
 <body data-theme="alabaster" class="chrome-hidden">
@@ -815,6 +835,8 @@ const META = BOOK.meta;
 const TOTAL = PAGES.length;
 
 let currentIdx = 0;
+let currentSubIdx = 0;
+let currentSubTotal = 1;
 let soundEnabled = true;
 let soundStyle = "paperback";
 let fontScale = 1.0;
@@ -1194,60 +1216,178 @@ function attachPageHandlers(sheetEl) {
 }
 
 
-function fitSheetToViewport(sheetEl) {
-  if (!sheetEl) return;
+function paginateSheetReflow(sheetEl, requestedSubIdx) {
+  if (!sheetEl) return { subIdx: 0, subTotal: 1 };
   const pb = sheetEl.querySelector(".page-body");
-  if (!pb || pb.clientHeight < 80) return;
-  const baseScale = typeof fontScale === "number" ? fontScale : (parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--font-scale")) || 1);
+  if (!pb || pb.clientHeight < 80) return { subIdx: 0, subTotal: 1 };
+
+  const baseScale = typeof fontScale === "number" ? fontScale : 1.0;
+
+  // Reset any previous reflow markers or inline overrides
   pb.classList.remove("compact-fit", "allow-scroll");
   pb.style.removeProperty("--font-scale");
+  pb.querySelectorAll(".reflow-cont-hdr, .reflow-cont-cue").forEach(el => el.remove());
+  pb.querySelectorAll("[data-reflow-hidden='1']").forEach(el => {
+    el.style.display = "";
+    el.removeAttribute("data-reflow-hidden");
+  });
 
-  // If the reader explicitly enlarged text with A+, honor their chosen size cleanly
-  if (baseScale > 1.01) {
-    if (pb.scrollHeight > pb.clientHeight + 2) {
-      pb.classList.add("allow-scroll");
+  const footNum = sheetEl.querySelector(".page-foot-num");
+  const logicalNum = currentIdx + 1;
+
+  // Case A: Already fits 100% on 1 screen with zero scroll
+  if (pb.scrollHeight <= pb.clientHeight + 1) {
+    if (footNum) footNum.textContent = `${logicalNum} / ${TOTAL}`;
+    return { subIdx: 0, subTotal: 1 };
+  }
+
+  // Case B: At default 100% or smaller, try gentle compact-fit first to keep 1 command = 1 page
+  if (baseScale <= 1.01) {
+    pb.classList.add("compact-fit");
+    if (pb.scrollHeight <= pb.clientHeight + 1) {
+      if (footNum) footNum.textContent = `${logicalNum} / ${TOTAL}`;
+      return { subIdx: 0, subTotal: 1 };
     }
-    return;
+    const minDefaultScale = 0.84;
+    let s = baseScale;
+    while (pb.scrollHeight > pb.clientHeight + 1 && s > minDefaultScale) {
+      s = Math.max(minDefaultScale, +(s - 0.025).toFixed(3));
+      pb.style.setProperty("--font-scale", String(s));
+    }
+    if (pb.scrollHeight <= pb.clientHeight + 1) {
+      if (footNum) footNum.textContent = `${logicalNum} / ${TOTAL}`;
+      return { subIdx: 0, subTotal: 1 };
+    }
+    // If still overflows (e.g. dense bonus/TOC page), restore user scale and reflow into sideways sub-pages!
+    pb.style.removeProperty("--font-scale");
   }
 
-  // Force layout read
-  if (pb.scrollHeight <= pb.clientHeight) return;
+  // Case C: True Kindle Dynamic Reflow — split blocks cleanly into sideways sub-pages (ZERO vertical scroll!)
+  const directChildren = Array.from(pb.children);
+  let container = pb;
+  let isCardSplit = false;
+  let cardTitleText = "";
 
-  // Step 1: Try tighter vertical spacing before shrinking font
-  pb.classList.add("compact-fit");
-  if (pb.scrollHeight <= pb.clientHeight) return;
-
-  // Step 2: Smoothly step down local font scale until 100% of the card fits inside viewport
-  const minScale = 0.60;
-  let s = baseScale;
-  let guard = 0;
-  while (pb.scrollHeight > pb.clientHeight && s > minScale && guard < 40) {
-    s = Math.max(minScale, +(s - 0.025).toFixed(3));
-    pb.style.setProperty("--font-scale", String(s));
-    guard++;
+  if (directChildren.length === 1 && (directChildren[0].classList.contains("cmd-card") || directChildren[0].classList.contains("b-card"))) {
+    const innerKids = Array.from(directChildren[0].children);
+    if (innerKids.length >= 2) {
+      container = directChildren[0];
+      isCardSplit = true;
+      const tEl = container.querySelector(".cmd-name, .b-title");
+      if (tEl) cardTitleText = tEl.textContent.trim();
+    }
   }
 
-  // Safety net only for extreme edge cases
-  if (pb.scrollHeight > pb.clientHeight + 4) {
-    pb.classList.add("allow-scroll");
+  const blocks = Array.from(container.children);
+  if (blocks.length < 2) {
+    // Single indivisible block (e.g. cover or single image) -> gentle fit
+    if (footNum) footNum.textContent = `${logicalNum} / ${TOTAL}`;
+    return { subIdx: 0, subTotal: 1 };
+  }
+
+  const pbStyle = getComputedStyle(pb);
+  const pbPadV = (parseFloat(pbStyle.paddingTop) || 0) + (parseFloat(pbStyle.paddingBottom) || 0);
+  let cardChromeV = 0;
+  if (isCardSplit) {
+    const cs = getComputedStyle(container);
+    cardChromeV = (parseFloat(cs.paddingTop) || 0) + (parseFloat(cs.paddingBottom) || 0) + 4;
+  }
+  // Reserve 28px for continuation header / Continued -> cue so nothing ever clips
+  const availH = Math.max(140, pb.clientHeight - pbPadV - cardChromeV - 28);
+
+  const chunks = [];
+  let curChunk = [];
+  let curH = 0;
+
+  blocks.forEach((el) => {
+    const cs = getComputedStyle(el);
+    const h = el.getBoundingClientRect().height + (parseFloat(cs.marginTop) || 0) + (parseFloat(cs.marginBottom) || 0);
+    if (curChunk.length > 0 && curH + h > availH) {
+      chunks.push(curChunk);
+      curChunk = [el];
+      curH = h;
+    } else {
+      curChunk.push(el);
+      curH += h;
+    }
+  });
+  if (curChunk.length) chunks.push(curChunk);
+
+  const subTotal = Math.max(1, chunks.length);
+  let subIdx = requestedSubIdx < 0 ? (subTotal - 1) : Math.min(subTotal - 1, Math.max(0, requestedSubIdx));
+
+  // Show only the blocks belonging to chunks[subIdx]
+  const activeSet = new Set(chunks[subIdx]);
+  blocks.forEach((el) => {
+    if (!activeSet.has(el)) {
+      el.style.display = "none";
+      el.setAttribute("data-reflow-hidden", "1");
+    }
+  });
+
+  // Add sleek continuation header on Sub-Page 2+ of a card
+  if (subIdx > 0 && isCardSplit && cardTitleText) {
+    const hdr = document.createElement("div");
+    hdr.className = "reflow-cont-hdr";
+    hdr.innerHTML = `<span>${esc(cardTitleText)} &middot; cont.</span><span>Part ${subIdx + 1} of ${subTotal}</span>`;
+    container.insertBefore(hdr, container.firstChild);
+  }
+
+  // Add subtle "Continued ->" cue on non-final sub-pages
+  if (subIdx < subTotal - 1) {
+    const cue = document.createElement("div");
+    cue.className = "reflow-cont-cue";
+    cue.innerHTML = `Continued on next flip &#8594;`;
+    container.appendChild(cue);
+  }
+
+  // Final micro-guard: if a single oversized block still touches the bottom by a few pixels, tighten spacing slightly (never scroll!)
+  if (pb.scrollHeight > pb.clientHeight + 1) {
+    pb.classList.add("compact-fit");
+  }
+
+  if (footNum) {
+    footNum.textContent = subTotal > 1 ? `${logicalNum} (${subIdx + 1}/${subTotal}) / ${TOTAL}` : `${logicalNum} / ${TOTAL}`;
+  }
+  return { subIdx, subTotal };
+}
+
+function fitSheetToViewport(sheetEl, requestedSubIdx) {
+  const res = paginateSheetReflow(sheetEl, typeof requestedSubIdx === "number" ? requestedSubIdx : currentSubIdx);
+  currentSubIdx = res.subIdx;
+  currentSubTotal = res.subTotal;
+  updateSubChrome();
+}
+
+function updateSubChrome() {
+  const pBtn = document.getElementById("btnPrev");
+  const nBtn = document.getElementById("btnNext");
+  if (pBtn) pBtn.disabled = (currentIdx <= 0 && currentSubIdx <= 0);
+  if (nBtn) nBtn.disabled = (currentIdx >= TOTAL - 1 && currentSubIdx >= currentSubTotal - 1);
+  const lbl = document.getElementById("scrubLabel");
+  if (lbl) {
+    lbl.textContent = currentSubTotal > 1
+      ? `Page ${currentIdx + 1} (${currentSubIdx + 1}/${currentSubTotal}) of ${TOTAL}`
+      : `Page ${currentIdx + 1} of ${TOTAL}`;
   }
 }
-function scheduleFit(sheetEl) {
-  fitSheetToViewport(sheetEl);
-  requestAnimationFrame(() => fitSheetToViewport(sheetEl));
-  setTimeout(() => fitSheetToViewport(sheetEl), 120);
+
+function scheduleFit(sheetEl, requestedSubIdx) {
+  fitSheetToViewport(sheetEl, requestedSubIdx);
+  requestAnimationFrame(() => fitSheetToViewport(sheetEl, currentSubIdx));
 }
 if (document.fonts && document.fonts.ready) {
   document.fonts.ready.then(() => {
     const active = document.querySelector("#bookFrame .page-sheet:last-of-type");
-    if (active) fitSheetToViewport(active);
+    if (active) fitSheetToViewport(active, currentSubIdx);
   });
 }
 
-function renderPage(newIdx, dir, isJump) {
+function renderPage(newIdx, dir, isJump, targetSubIdx = 0) {
   const frame = document.getElementById("bookFrame");
   const oldSheets = Array.from(frame.querySelectorAll(".page-sheet"));
 
+  currentIdx = newIdx;
   const nextSheet = document.createElement("div");
   nextSheet.className = "page-sheet";
   nextSheet.innerHTML = buildPageContent(newIdx);
@@ -1262,37 +1402,52 @@ function renderPage(newIdx, dir, isJump) {
 
     if (dir > 0) {
       frame.appendChild(nextSheet);
-      scheduleFit(nextSheet);
+      scheduleFit(nextSheet, targetSubIdx);
       nextSheet.classList.add("flip-next-in");
       oldSheet.classList.add("flip-next-out");
     } else {
       frame.appendChild(nextSheet);
-      scheduleFit(nextSheet);
+      scheduleFit(nextSheet, targetSubIdx);
       nextSheet.classList.add("flip-prev-in");
       oldSheet.classList.add("flip-prev-out");
     }
     setTimeout(() => {
       oldSheet.remove();
       nextSheet.classList.remove("flip-next-in", "flip-prev-in");
-      fitSheetToViewport(nextSheet);
+      fitSheetToViewport(nextSheet, currentSubIdx);
       isFlipping = false;
     }, 430);
   } else {
     oldSheets.forEach(s => s.remove());
     frame.appendChild(nextSheet);
-    scheduleFit(nextSheet);
+    scheduleFit(nextSheet, targetSubIdx);
   }
 
-  currentIdx = newIdx;
   updateChrome();
+  updateSubChrome();
   savePrefs();
 }
 
 function turnPage(delta) {
   if (isFlipping) return;
-  const target = currentIdx + delta;
-  if (target < 0 || target >= TOTAL) return;
-  renderPage(target, delta > 0 ? 1 : -1, false);
+  if (delta > 0) {
+    if (currentSubIdx + 1 < currentSubTotal) {
+      renderPage(currentIdx, 1, false, currentSubIdx + 1);
+      return;
+    }
+    const target = currentIdx + 1;
+    if (target >= TOTAL) return;
+    renderPage(target, 1, false, 0);
+  } else if (delta < 0) {
+    if (currentSubIdx > 0) {
+      renderPage(currentIdx, -1, false, currentSubIdx - 1);
+      return;
+    }
+    const target = currentIdx - 1;
+    if (target < 0) return;
+    // Land on the last sub-page of the previous logical page!
+    renderPage(target, -1, false, -1);
+  }
 }
 
 function jumpToPage(targetIdx, pushHistory) {
@@ -1470,7 +1625,7 @@ function openSettingsDrawer() {
     </div>
     <div class="setting-row" style="border-bottom:none;opacity:0.75;font-size:12px;">
       <strong>Reader Version</strong>
-      <span>V-Books Reader v2.5</span>
+      <span>V-Books Reader v3.0 (Kindle Reflow)</span>
     </div>
   `;
   openDrawer("Kindle Display & Audio", html, (body) => {
@@ -1480,7 +1635,7 @@ function openSettingsDrawer() {
       const fr = body.querySelector("#fontReset");
       if (fr) fr.textContent = Math.round(fontScale * 100) + "%";
       const active = document.querySelector("#bookFrame .page-sheet:last-of-type");
-      if (active) fitSheetToViewport(active);
+      if (active) { currentSubIdx = 0; fitSheetToViewport(active, 0); }
     }
     body.querySelector("#fontDown").addEventListener("click", () => { fontScale = Math.max(0.76, +(fontScale - 0.08).toFixed(2)); applyFontChange(); });
     body.querySelector("#fontReset").addEventListener("click", () => { fontScale = 1.0; applyFontChange(); });
@@ -1539,7 +1694,7 @@ bookFrame.addEventListener("touchend", (e) => {
 
 window.addEventListener("resize", () => {
   const active = document.querySelector("#bookFrame .page-sheet:last-of-type");
-  if (active) fitSheetToViewport(active);
+  if (active) { currentSubIdx = 0; fitSheetToViewport(active, 0); }
 });
 
 // Wire Controls
