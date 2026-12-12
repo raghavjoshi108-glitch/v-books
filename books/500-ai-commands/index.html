@@ -726,7 +726,7 @@
 
 
   /* v2.4 Portrait Mobile Topbar Fit + Centered Chapter Opener */
-  .page-body:has(.opener-card) {
+  .page-body:has(.opener-banner), .page-body:has(.opener-card), .page-body:has(.cat-banner), .page-body:has(.opener-box) {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -761,7 +761,7 @@
       <button class="icon-btn back-jump" id="btnBackJump" title="Return to previous page">&#8617; Back</button>
     </div>
     <div class="top-group">
-      <button class="icon-btn active" id="btnSound" title="Toggle Paper Flip Sound">&#128266; Sound</button>
+      <button class="icon-btn active" id="btnSound" title="Toggle Paper Flip Sound">&#128266;<span class="btn-lbl"> Sound</span></button>
       <button class="icon-btn" id="btnBookmark" title="Bookmark Page">&#128278;</button>
       <button class="icon-btn" id="btnSettings" title="Font & Theme">Aa</button>
       <button class="icon-btn" id="btnFullscreen" title="Full Screen"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg></button>
@@ -1198,9 +1198,17 @@ function fitSheetToViewport(sheetEl) {
   if (!sheetEl) return;
   const pb = sheetEl.querySelector(".page-body");
   if (!pb || pb.clientHeight < 80) return;
-  const baseScale = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--font-scale")) || 1;
+  const baseScale = typeof fontScale === "number" ? fontScale : (parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--font-scale")) || 1);
   pb.classList.remove("compact-fit", "allow-scroll");
   pb.style.removeProperty("--font-scale");
+
+  // If the reader explicitly enlarged text with A+, honor their chosen size cleanly
+  if (baseScale > 1.01) {
+    if (pb.scrollHeight > pb.clientHeight + 2) {
+      pb.classList.add("allow-scroll");
+    }
+    return;
+  }
 
   // Force layout read
   if (pb.scrollHeight <= pb.clientHeight) return;
@@ -1331,7 +1339,7 @@ function updateChrome() {
 
   const sndBtn = document.getElementById("btnSound");
   sndBtn.classList.toggle("active", soundEnabled);
-  sndBtn.innerHTML = soundEnabled ? "&#128266; Sound" : "&#128263; Muted";
+  sndBtn.innerHTML = soundEnabled ? '&#128266;<span class="btn-lbl"> Sound</span>' : '&#128263;<span class="btn-lbl"> Muted</span>';
 
   document.documentElement.style.setProperty("--font-scale", String(fontScale));
   document.body.setAttribute("data-theme", theme);
@@ -1418,7 +1426,7 @@ function openSettingsDrawer() {
       <strong>Reading Font Size</strong>
       <div class="pill-group">
         <button class="pill-btn" id="fontDown">A&minus;</button>
-        <button class="pill-btn" id="fontReset">100%</button>
+        <button class="pill-btn" id="fontReset">${Math.round(fontScale * 100)}%</button>
         <button class="pill-btn" id="fontUp">A+</button>
       </div>
     </div>
@@ -1462,13 +1470,21 @@ function openSettingsDrawer() {
     </div>
     <div class="setting-row" style="border-bottom:none;opacity:0.75;font-size:12px;">
       <strong>Reader Version</strong>
-      <span>V-Books Reader v2.4</span>
+      <span>V-Books Reader v2.5</span>
     </div>
   `;
   openDrawer("Kindle Display & Audio", html, (body) => {
-    body.querySelector("#fontDown").addEventListener("click", () => { fontScale = Math.max(0.85, +(fontScale - 0.08).toFixed(2)); updateChrome(); savePrefs(); });
-    body.querySelector("#fontReset").addEventListener("click", () => { fontScale = 1.0; updateChrome(); savePrefs(); });
-    body.querySelector("#fontUp").addEventListener("click", () => { fontScale = Math.min(1.3, +(fontScale + 0.08).toFixed(2)); updateChrome(); savePrefs(); });
+    function applyFontChange() {
+      updateChrome();
+      savePrefs();
+      const fr = body.querySelector("#fontReset");
+      if (fr) fr.textContent = Math.round(fontScale * 100) + "%";
+      const active = document.querySelector("#bookFrame .page-sheet:last-of-type");
+      if (active) fitSheetToViewport(active);
+    }
+    body.querySelector("#fontDown").addEventListener("click", () => { fontScale = Math.max(0.76, +(fontScale - 0.08).toFixed(2)); applyFontChange(); });
+    body.querySelector("#fontReset").addEventListener("click", () => { fontScale = 1.0; applyFontChange(); });
+    body.querySelector("#fontUp").addEventListener("click", () => { fontScale = Math.min(1.4, +(fontScale + 0.08).toFixed(2)); applyFontChange(); });
     body.querySelectorAll("[data-th]").forEach(btn => {
       btn.addEventListener("click", () => {
         theme = btn.getAttribute("data-th");
