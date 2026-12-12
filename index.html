@@ -384,6 +384,43 @@
     .shelf-grid.single-book .book-cover { width: 92px; }
   }
 
+
+  /* v2.2 Mobile Header & Hero Button Polish */
+  .brand-wrap { flex: 1; min-width: 0; overflow: hidden; }
+  .brand-wrap > div:last-child { min-width: 0; overflow: hidden; }
+  .brand-title { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  @media (max-width: 560px) {
+    .hero-card { padding: 14px; gap: 12px; }
+    .hero-cover-wrap { width: 102px; }
+    .hero-btns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      width: 100%;
+    }
+    .hero-btns .btn-read {
+      grid-column: 1 / -1;
+      justify-content: center;
+      width: 100%;
+    }
+    .hero-btns .btn-ghost,
+    .hero-btns .btn-wa-inline {
+      justify-content: center;
+      padding: 8px 8px;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+  }
+  @media (max-width: 440px) {
+    .header-inner { gap: 6px; }
+    .brand-wrap { gap: 7px; }
+    .brand-emblem { width: 32px; height: 32px; font-size: 15px; border-radius: 8px; }
+    .brand-title { font-size: 16px; letter-spacing: 0.02em; }
+    .brand-sub { font-size: 10px; }
+    .hdr-actions { gap: 4px; }
+    .hdr-btn { height: 31px; padding: 0 7px; font-size: 11px; border-radius: 8px; }
+  }
+
 </style>
 </head>
 <body data-theme="parchment">
@@ -434,7 +471,7 @@
   <section class="shelf-grid" id="shelfGrid"></section>
 
   <footer class="lib-footer">
-    <strong>V-Books</strong> &bull; Turn the Page. Master the Skill. Get Results. &bull; By Raghav B Joshi
+    <strong>V-Books</strong> <span style="opacity:0.75;font-weight:700;">v2.2</span> &bull; Turn the Page. Master the Skill. Get Results. &bull; By Raghav B Joshi
   </footer>
 </main>
 
@@ -741,7 +778,7 @@ function renderHero() {
         <div class="hero-btns">
           <button class="btn-read" id="heroReadBtn">${cta}</button>
           <button class="btn-ghost" id="heroBmBtn">&#128278; ${prog.bookmarks.length} Bookmark${prog.bookmarks.length === 1 ? '' : 's'}</button>
-          <button class="btn-wa-inline" id="heroShareBtn">&#128172; Share on WhatsApp</button>
+          <button class="btn-wa-inline" id="heroShareBtn">&#128172; Share</button>
         </div>
       </div>
     </div>
@@ -1079,6 +1116,7 @@ function renderOwnerBody() {
   } else {
     wrap.innerHTML = `
       <div class="owner-item">
+        <div style="font-size:13px;margin-bottom:6px;"><strong>App Version:</strong> V-Books v2.2</div>
         <div style="font-size:13px;margin-bottom:8px;"><strong>Backend Mode:</strong> ${IS_LIVE_SUPABASE ? "Live Supabase + Meta WhatsApp OTP" : "Interactive Preview Mode (configure config.js for live Supabase + WhatsApp OTP)"}</div>
         <div style="font-size:12.5px;color:var(--ink-muted);">Edit <code>config.js</code> in your GitHub repository to connect your Supabase Project URL, Anon Key, Owner Mobile Number, and Purchase WhatsApp / Razorpay link.</div>
       </div>`;
