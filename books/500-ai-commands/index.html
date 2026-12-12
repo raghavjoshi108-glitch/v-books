@@ -606,6 +606,33 @@
   .page-body.compact-fit .b-card { padding: 5px 8px; margin-bottom: 4px; line-height: 1.26; }
   .page-body.compact-fit .toc-row { padding: 2.5px 2px; }
 
+
+  /* v2.2 Clean-Fit Polish: Zero Ribbon Overlap, 1-Line Header, Safe-Area Footer */
+  .page-head {
+    padding: max(6px, env(safe-area-inset-top)) 42px 5px 14px;
+    gap: 8px;
+  }
+  .page-head-title { max-width: none; flex: 1; min-width: 0; }
+  .page-head > span:last-child { white-space: nowrap; flex-shrink: 0; font-size: 9.5px; letter-spacing: 0.04em; }
+  .page-foot {
+    padding: 5px 14px max(7px, env(safe-area-inset-bottom)) 14px;
+  }
+  .silk-ribbon {
+    top: env(safe-area-inset-top);
+    right: 8px;
+    width: 24px;
+    height: 26px;
+    padding-top: 3px;
+    font-size: 10px;
+  }
+  .silk-ribbon.tied {
+    height: 32px;
+  }
+  .cmd-card {
+    height: auto;
+    max-height: 100%;
+  }
+
 </style>
 </head>
 <body data-theme="alabaster" class="chrome-hidden">
@@ -1048,30 +1075,43 @@ function attachPageHandlers(sheetEl) {
 function fitSheetToViewport(sheetEl) {
   if (!sheetEl) return;
   const pb = sheetEl.querySelector(".page-body");
-  if (!pb) return;
+  if (!pb || pb.clientHeight < 80) return;
   const baseScale = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--font-scale")) || 1;
   pb.classList.remove("compact-fit", "allow-scroll");
   pb.style.removeProperty("--font-scale");
 
   // Force layout read
-  if (pb.scrollHeight <= pb.clientHeight + 1) return;
+  if (pb.scrollHeight <= pb.clientHeight) return;
 
   // Step 1: Try tighter vertical spacing before shrinking font
   pb.classList.add("compact-fit");
-  if (pb.scrollHeight <= pb.clientHeight + 1) return;
+  if (pb.scrollHeight <= pb.clientHeight) return;
 
-  // Step 2: Smoothly step down local font scale until the entire page fits with zero scroll
-  const minScale = Math.max(0.66, baseScale * 0.66);
+  // Step 2: Smoothly step down local font scale until 100% of the card fits inside viewport
+  const minScale = 0.60;
   let s = baseScale;
-  while (pb.scrollHeight > pb.clientHeight + 1 && s > minScale) {
-    s = Math.max(minScale, +(s - 0.03).toFixed(3));
+  let guard = 0;
+  while (pb.scrollHeight > pb.clientHeight && s > minScale && guard < 40) {
+    s = Math.max(minScale, +(s - 0.025).toFixed(3));
     pb.style.setProperty("--font-scale", String(s));
+    guard++;
   }
 
-  // Safety net only if user zoomed very high on an unusually tiny viewport
+  // Safety net only for extreme edge cases
   if (pb.scrollHeight > pb.clientHeight + 4) {
     pb.classList.add("allow-scroll");
   }
+}
+function scheduleFit(sheetEl) {
+  fitSheetToViewport(sheetEl);
+  requestAnimationFrame(() => fitSheetToViewport(sheetEl));
+  setTimeout(() => fitSheetToViewport(sheetEl), 120);
+}
+if (document.fonts && document.fonts.ready) {
+  document.fonts.ready.then(() => {
+    const active = document.querySelector("#bookFrame .page-sheet:last-of-type");
+    if (active) fitSheetToViewport(active);
+  });
 }
 
 function renderPage(newIdx, dir, isJump) {
@@ -1092,24 +1132,25 @@ function renderPage(newIdx, dir, isJump) {
 
     if (dir > 0) {
       frame.appendChild(nextSheet);
-      fitSheetToViewport(nextSheet);
+      scheduleFit(nextSheet);
       nextSheet.classList.add("flip-next-in");
       oldSheet.classList.add("flip-next-out");
     } else {
       frame.appendChild(nextSheet);
-      fitSheetToViewport(nextSheet);
+      scheduleFit(nextSheet);
       nextSheet.classList.add("flip-prev-in");
       oldSheet.classList.add("flip-prev-out");
     }
     setTimeout(() => {
       oldSheet.remove();
       nextSheet.classList.remove("flip-next-in", "flip-prev-in");
+      fitSheetToViewport(nextSheet);
       isFlipping = false;
     }, 430);
   } else {
     oldSheets.forEach(s => s.remove());
     frame.appendChild(nextSheet);
-    fitSheetToViewport(nextSheet);
+    scheduleFit(nextSheet);
   }
 
   currentIdx = newIdx;
