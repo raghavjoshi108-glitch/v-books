@@ -6,10 +6,10 @@ window.VBOOKS_CONFIG = {
   SUPABASE_ANON_KEY: "",
 
   // Owner's 10-digit mobile number (unlocks the private Owner Master Panel automatically)
-  OWNER_MOBILE: "9999999999",
+  OWNER_MOBILE: "9886017511",
 
   // WhatsApp number (with country code, no +) where readers request/purchase Book PINs
-  PURCHASE_WHATSAPP: "919999999999",
+  PURCHASE_WHATSAPP: "919886017511",
 
   // Default payment page URL (optional — e.g. Razorpay Payment Page). If blank, uses WhatsApp order chat.
   DEFAULT_PAYMENT_URL: ""
