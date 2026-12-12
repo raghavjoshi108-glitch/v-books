@@ -1435,6 +1435,10 @@ function openSettingsDrawer() {
         <button class="pill-btn" id="sndTestJump">&#128266; Page Riffle</button>
       </div>
     </div>
+    <div class="setting-row" style="border-bottom:none;opacity:0.75;font-size:12px;">
+      <strong>Reader Version</strong>
+      <span>V-Books Reader v2.3</span>
+    </div>
   `;
   openDrawer("Kindle Display & Audio", html, (body) => {
     body.querySelector("#fontDown").addEventListener("click", () => { fontScale = Math.max(0.85, +(fontScale - 0.08).toFixed(2)); updateChrome(); savePrefs(); });
