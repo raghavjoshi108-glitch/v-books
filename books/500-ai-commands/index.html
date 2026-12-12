@@ -724,6 +724,31 @@
     width: 100%; accent-color: #B06000; height: 6px; cursor: pointer;
   }
 
+
+  /* v2.4 Portrait Mobile Topbar Fit + Centered Chapter Opener */
+  .page-body:has(.opener-card) {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  @media (max-width: 560px) {
+    .topbar {
+      padding: env(safe-area-inset-top) 6px 0 6px;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .topbar::-webkit-scrollbar { display: none; }
+    .top-group { gap: 4px; }
+    .icon-btn {
+      height: 32px;
+      padding: 0 7px;
+      font-size: 11px;
+      gap: 3px;
+    }
+    .icon-btn .btn-lbl { display: none; }
+  }
+
 </style>
 </head>
 <body data-theme="alabaster" class="chrome-hidden">
@@ -731,8 +756,8 @@
   <header class="topbar">
     <div class="top-group">
       <a class="icon-btn" href="../../index.html" title="Back to V-Books" style="text-decoration:none;">&#8592; V-Books</a>
-      <button class="icon-btn" id="btnToc" title="Table of Contents">&#9776; Contents</button>
-      <button class="icon-btn" id="btnSearch" title="Search 500 Commands">&#128269; Search</button>
+      <button class="icon-btn" id="btnToc" title="Table of Contents">&#9776;<span class="btn-lbl"> Contents</span></button>
+      <button class="icon-btn" id="btnSearch" title="Search 500 Commands">&#128269;<span class="btn-lbl"> Search</span></button>
       <button class="icon-btn back-jump" id="btnBackJump" title="Return to previous page">&#8617; Back</button>
     </div>
     <div class="top-group">
@@ -1437,7 +1462,7 @@ function openSettingsDrawer() {
     </div>
     <div class="setting-row" style="border-bottom:none;opacity:0.75;font-size:12px;">
       <strong>Reader Version</strong>
-      <span>V-Books Reader v2.3</span>
+      <span>V-Books Reader v2.4</span>
     </div>
   `;
   openDrawer("Kindle Display & Audio", html, (body) => {
