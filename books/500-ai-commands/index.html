@@ -907,6 +907,7 @@ const PAGE_AUDIO = {"paperback": ["data:audio/mpeg;base64,SUQzBAAAAAAAI1RTU0UAAA
 
 const PAGES = BOOK.pages;
 const META = BOOK.meta;
+const READER_VERSION = "v3.5";
 const TOTAL = PAGES.length;
 
 let currentIdx = 0;
@@ -952,12 +953,16 @@ function loadPrefs() {
     if (typeof saved.brightness === "number") brightness = Math.min(100, Math.max(45, saved.brightness));
     if (Array.isArray(saved.bookmarks)) bookmarks = saved.bookmarks;
     if (saved.bookmarkLabels && typeof saved.bookmarkLabels === "object") bookmarkLabels = saved.bookmarkLabels;
+    if (saved.bookVersion !== READER_VERSION) {
+      saved.bookVersion = READER_VERSION;
+      localStorage.setItem("u500_flipbook_v1", JSON.stringify(saved));
+    }
   } catch (e) {}
 }
 function savePrefs() {
   try {
     localStorage.setItem("u500_flipbook_v1", JSON.stringify({
-      idx: currentIdx, sound: soundEnabled, soundStyle, fontScale, theme, layoutMode, warmth, brightness, bookmarks, bookmarkLabels
+      idx: currentIdx, sound: soundEnabled, soundStyle, fontScale, theme, layoutMode, warmth, brightness, bookmarks, bookmarkLabels, bookVersion: READER_VERSION
     }));
   } catch (e) {}
 }
@@ -1120,6 +1125,7 @@ function buildPageContent(idx) {
       <div class="cover-author">
         <div class="cover-author-line"></div>
         <div class="cover-author-name">By Raghav B Joshi</div>
+        <div style="font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,248,236,0.72);margin-top:4px;font-weight:600;">Edition ${READER_VERSION}</div>
       </div>
       <div class="cover-cue">Swipe to Open &#8594; &bull; Tap Center for Menu</div>
     </div>`;
@@ -1316,7 +1322,7 @@ function buildPageContent(idx) {
     </div>
     <div class="page-body">${body}</div>
     <div class="page-foot">
-      <span>Created by Raghav B Joshi</span>
+      <span>Created by Raghav B Joshi &bull; ${READER_VERSION}</span>
       <span class="page-foot-num">${pageNum} / ${TOTAL}</span>
     </div>
   `;
