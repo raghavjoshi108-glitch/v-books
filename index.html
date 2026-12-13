@@ -609,7 +609,7 @@
   <section class="shelf-grid" id="shelfGrid"></section>
 
   <footer class="lib-footer">
-    <strong>V-Books</strong> <span style="opacity:0.75;font-weight:700;">v2.4</span> &bull; Turn the Page. Master the Skill. Get Results. &bull; By Raghav B Joshi
+    <strong>V-Books</strong> <span style="opacity:0.75;font-weight:700;">v2.5</span> &bull; Turn the Page. Master the Skill. Get Results. &bull; By Raghav B Joshi
   </footer>
 </main>
 
@@ -775,17 +775,18 @@ function isBookUnlockedForMe(book) {
 }
 
 function getBookProgress(book) {
+  const fallbackVer = book.version || "";
   try {
     const raw = localStorage.getItem(book.storageKey || ("vbooks_" + book.id));
-    if (!raw) return { page: 1, pct: 0, started: false, bookmarks: [], bookmarkLabels: {} };
+    if (!raw) return { page: 1, pct: 0, started: false, bookmarks: [], bookmarkLabels: {}, bookVersion: fallbackVer };
     const d = JSON.parse(raw);
     const idx = typeof d.idx === "number" ? d.idx : 0;
     const total = Math.max(1, book.pages || 1);
     const bms = Array.isArray(d.bookmarks) ? d.bookmarks : [];
     const lbls = (d.bookmarkLabels && typeof d.bookmarkLabels === "object") ? d.bookmarkLabels : {};
-    return { page: idx + 1, pct: Math.min(100, Math.round(((idx + 1) / total) * 100)), started: idx > 0, bookmarks: bms, bookmarkLabels: lbls };
+    return { page: idx + 1, pct: Math.min(100, Math.round(((idx + 1) / total) * 100)), started: idx > 0, bookmarks: bms, bookmarkLabels: lbls, bookVersion: d.bookVersion || fallbackVer };
   } catch (e) {
-    return { page: 1, pct: 0, started: false, bookmarks: [], bookmarkLabels: {} };
+    return { page: 1, pct: 0, started: false, bookmarks: [], bookmarkLabels: {}, bookVersion: fallbackVer };
   }
 }
 
@@ -918,7 +919,7 @@ function renderHero() {
         <p class="hero-sub">${heroBook.subtitle || ""}</p>
         <div class="prog-row">
           <div class="prog-track"><div class="prog-fill" style="width:${Math.max(prog.pct, prog.started ? 4 : 0)}%"></div></div>
-          <span class="prog-txt">${prog.started ? ("Left off at Page " + prog.page + " of " + heroBook.pages + " (" + prog.pct + "%)") : (heroBook.pages + " Pages")}</span>
+          <span class="prog-txt">${prog.started ? ("Left off at Page " + prog.page + " of " + heroBook.pages + " (" + prog.pct + "%)") : (heroBook.pages + " Pages")}${prog.bookVersion ? (" &bull; Edition " + prog.bookVersion) : ""}</span>
         </div>
         <div class="hero-btns">
           <button class="btn-read" id="heroReadBtn">${cta}</button>
@@ -992,7 +993,7 @@ function renderShelf() {
           <div class="book-author">By ${b.author}</div>
           ${b.subtitle ? `<div class="book-desc">${b.subtitle}</div>` : ''}
           <div class="book-meta">
-            <span>${b.pages} pages</span>
+            <span>${b.pages} pages${p.bookVersion ? (" &bull; Edition " + p.bookVersion) : ""}</span>
             <span>${locked ? ('&#8377;' + (b.price || 199)) : (p.started ? ("Pg " + p.page + (p.bookmarks.length ? " • &#128278;" + p.bookmarks.length : "")) : "Open")}</span>
           </div>
           <div class="mini-prog"><div class="mini-prog-fill" style="width:${p.pct}%"></div></div>
@@ -1264,7 +1265,7 @@ function renderOwnerBody() {
   } else {
     wrap.innerHTML = `
       <div class="owner-item">
-        <div style="font-size:13px;margin-bottom:6px;"><strong>App Version:</strong> V-Books v2.4</div>
+        <div style="font-size:13px;margin-bottom:6px;"><strong>App Version:</strong> V-Books v2.5</div>
         <div style="font-size:13px;margin-bottom:8px;"><strong>Backend Mode:</strong> ${IS_LIVE_SUPABASE ? "Live Supabase + Meta WhatsApp OTP" : "Interactive Preview Mode (configure config.js for live Supabase + WhatsApp OTP)"}</div>
         <div style="font-size:12.5px;color:var(--ink-muted);">Edit <code>config.js</code> in your GitHub repository to connect your Supabase Project URL, Anon Key, Owner Mobile Number, and Purchase WhatsApp / Razorpay link.</div>
       </div>
@@ -1437,6 +1438,8 @@ async function init() {
   // Value-first: let visitors browse & read free editions immediately; prompt registration on Sign In / Save / Unlock
 }
 init();
+window.addEventListener("pageshow", () => { renderHero(); renderShelf(); });
+document.addEventListener("visibilitychange", () => { if (!document.hidden) { renderHero(); renderShelf(); } });
 
 if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
   window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
