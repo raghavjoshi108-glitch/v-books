@@ -25,6 +25,30 @@
         "Decisions",
         "Productivity"
       ]
+    },
+    {
+      "id": "msme-growth-playbook",
+      "title": "The MSME Growth Playbook",
+      "subtitle": "Turn Your Udyam Registration Into Faster Payments, Collateral-Free Capital & Bigger Buyers",
+      "author": "Raghav B Joshi",
+      "category": "Business & Sales Playbooks",
+      "pages": 49,
+      "featured": false,
+      "badge": "Free • 2026 Edition",
+      "cover": "covers/msme-growth-playbook.jpg",
+      "url": "books/msme-growth-playbook/index.html",
+      "storageKey": "vbooks_msme_growth_v1",
+      "isLocked": false,
+      "price": 0,
+      "pin": "",
+      "purchaseUrl": "",
+      "tags": [
+        "MSME",
+        "Udyam",
+        "Business",
+        "Payments",
+        "Funding"
+      ]
     }
   ],
   "categories": [
