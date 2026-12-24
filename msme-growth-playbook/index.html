@@ -1,0 +1,1788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>The MSME Growth Playbook — By Raghav B Joshi | V-Books</title>
+<meta name="description" content="Turn your Udyam registration into faster 45-day payments, collateral-free capital up to ₹10 Cr, and bigger buyers. Free interactive V-Books edition by Raghav B Joshi.">
+<meta name="theme-color" content="#2D1D14">
+
+<!-- Open Graph / WhatsApp Preview -->
+<meta property="og:type" content="book">
+<meta property="og:title" content="The MSME Growth Playbook — By Raghav B Joshi">
+<meta property="og:description" content="Turn your Udyam registration into faster payments, collateral-free capital & bigger buyers. Updated for 2026 Indian MSME rules. Free on V-Books.">
+<meta property="og:image" content="https://ebooks.vcontrol.in/covers/msme-growth-playbook.jpg">
+<meta property="og:url" content="https://ebooks.vcontrol.in/books/msme-growth-playbook/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The MSME Growth Playbook — By Raghav B Joshi">
+<meta name="twitter:description" content="Action-first 2026 MSME playbook with copy-paste invoice clauses, WhatsApp payment scripts, CGTMSE/MUDRA funding ladder, and GeM/ONDC checklists.">
+<meta name="twitter:image" content="https://ebooks.vcontrol.in/covers/msme-growth-playbook.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #EFE9DE;
+    --paper: #FAF9F6;
+    --card: #F3EDE1;
+    --ink: #161B22;
+    --muted: #5C5248;
+    --border: rgba(45, 29, 20, 0.13);
+    --espresso: #2D1D14;
+    --accent: #B45309;
+    --accent-soft: rgba(180, 83, 9, 0.11);
+    --pass: #137333;
+    --pass-bg: rgba(19, 115, 51, 0.11);
+    --warn: #B06000;
+    --warn-bg: rgba(176, 96, 0, 0.12);
+    --fail: #B3261E;
+    --fail-bg: rgba(179, 38, 30, 0.10);
+    --code-bg: #F1EAE0;
+    --shadow: 0 12px 34px rgba(32, 20, 12, 0.12);
+    --font-scale: 1;
+    --top-h: 50px;
+    --bot-h: 52px;
+  }
+
+  [data-theme="outdoor"] {
+    --bg: #E5E7EB;
+    --paper: #FFFFFF;
+    --card: #F3F4F6;
+    --ink: #090D12;
+    --muted: #374151;
+    --border: rgba(17, 24, 39, 0.18);
+    --espresso: #111827;
+    --accent: #9A3412;
+    --accent-soft: rgba(154, 52, 18, 0.10);
+    --code-bg: #F3F4F6;
+  }
+
+  [data-theme="sepia"] {
+    --bg: #E4D7BE;
+    --paper: #F5ECD9;
+    --card: #EAE0C9;
+    --ink: #2D1D14;
+    --muted: #655241;
+    --border: rgba(45, 29, 20, 0.16);
+    --espresso: #2D1D14;
+    --accent: #A34707;
+    --accent-soft: rgba(163, 71, 7, 0.12);
+    --code-bg: #E8DEC7;
+  }
+
+  [data-theme="night"] {
+    --bg: #110F0D;
+    --paper: #191614;
+    --card: #231F1B;
+    --ink: #ECE6DC;
+    --muted: #A99E91;
+    --border: rgba(246, 241, 231, 0.12);
+    --espresso: #F2C97D;
+    --accent: #E09F3E;
+    --accent-soft: rgba(224, 159, 62, 0.14);
+    --pass: #6DD58C;
+    --pass-bg: rgba(109, 213, 140, 0.14);
+    --warn: #F6C177;
+    --warn-bg: rgba(246, 193, 119, 0.15);
+    --fail: #F28B82;
+    --fail-bg: rgba(242, 139, 130, 0.14);
+    --code-bg: #27221D;
+    --shadow: 0 14px 40px rgba(0, 0, 0, 0.55);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+  html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Lora', Georgia, serif;
+    transition: background-color 0.22s ease, color 0.22s ease;
+  }
+
+  /* Comfort Overlays */
+  #warm-overlay, #dim-overlay {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 900;
+  }
+  #warm-overlay { background: rgba(255, 162, 54, 0); }
+  #dim-overlay { background: rgba(0, 0, 0, 0); }
+
+  /* App Shell */
+  .app-shell {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  /* Top Toolbar */
+  .topbar {
+    height: var(--top-h);
+    flex: 0 0 var(--top-h);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+    background: var(--paper);
+    border-bottom: 1px solid var(--border);
+    z-index: 50;
+    gap: 8px;
+  }
+  .topbar-left, .topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+    color: var(--espresso);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    white-space: nowrap;
+  }
+  .book-mini-title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--muted);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 240px;
+    display: none;
+  }
+  @media (min-width: 640px) {
+    .book-mini-title { display: block; }
+  }
+  .icon-btn {
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--ink);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 12.5px;
+    font-weight: 700;
+    height: 34px;
+    min-width: 34px;
+    padding: 0 9px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    transition: transform 0.12s ease, border-color 0.15s ease;
+  }
+  .icon-btn:active { transform: scale(0.95); }
+  .icon-btn.active {
+    background: var(--accent);
+    color: #FFFFFF;
+    border-color: var(--accent);
+  }
+  .ribbon-btn.bookmarked {
+    color: #FFFFFF;
+    background: var(--fail);
+    border-color: var(--fail);
+  }
+
+  /* Reader Stage */
+  .stage-wrap {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 10px;
+    position: relative;
+    overflow: hidden;
+  }
+  @media (min-width: 768px) {
+    .stage-wrap { padding: 14px 20px; }
+  }
+
+  .book-spread {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    max-width: 560px;
+    background: var(--paper);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    position: relative;
+  }
+  .book-spread.is-two-page {
+    max-width: 1120px;
+  }
+  .book-spread.is-two-page::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 24px;
+    transform: translateX(-50%);
+    background: linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.07) 48%, rgba(0,0,0,0.11) 50%, rgba(0,0,0,0.05) 54%, rgba(0,0,0,0) 100%);
+    pointer-events: none;
+    z-index: 5;
+  }
+  [data-theme="night"] .book-spread.is-two-page::after {
+    background: linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.32) 48%, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.22) 55%, rgba(0,0,0,0) 100%);
+  }
+
+  .page-sheet {
+    flex: 1 1 50%;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+    padding: 14px 18px 10px 18px;
+  }
+  @media (min-width: 768px) {
+    .page-sheet { padding: 20px 28px 12px 28px; }
+  }
+  .page-sheet.empty-right {
+    align-items: center;
+    justify-content: center;
+    color: var(--muted);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 12px;
+  }
+
+  .silk-ribbon {
+    position: absolute;
+    top: 0;
+    right: 22px;
+    width: 18px;
+    height: 34px;
+    background: var(--fail);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 76%, 0 100%);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.25);
+    z-index: 6;
+    display: none;
+  }
+  .page-sheet.has-bookmark .silk-ribbon { display: block; }
+
+  .page-body {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
+    font-size: calc(15px * var(--font-scale));
+    line-height: 1.52;
+  }
+
+  .page-footer {
+    flex: 0 0 24px;
+    height: 24px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    border-top: 1px solid var(--border);
+    padding-top: 4px;
+    margin-top: 6px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 10.5px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Tap Nav Edges (Desktop subtle arrows) */
+  .nav-edge {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 38px;
+    height: 64px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--paper);
+    color: var(--espresso);
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    z-index: 20;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.72;
+    transition: opacity 0.15s ease, transform 0.15s ease;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+  }
+  .nav-edge:hover { opacity: 1; }
+  .nav-edge:disabled { opacity: 0.18; cursor: default; }
+  .nav-prev { left: 8px; }
+  .nav-next { right: 8px; }
+  @media (min-width: 900px) {
+    .nav-edge { display: flex; }
+  }
+
+  /* Bottom Bar */
+  .bottombar {
+    height: var(--bot-h);
+    flex: 0 0 var(--bot-h);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+    background: var(--paper);
+    border-top: 1px solid var(--border);
+    gap: 10px;
+    z-index: 50;
+  }
+  .nav-pill {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--espresso);
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .nav-pill:disabled { opacity: 0.35; cursor: default; }
+  .scrubber-wrap {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    min-width: 0;
+  }
+  .scrubber-wrap input[type="range"] {
+    width: 100%;
+    max-width: 360px;
+    accent-color: var(--accent);
+    cursor: pointer;
+    height: 16px;
+  }
+  .page-counter {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 10.5px;
+    font-weight: 600;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  /* ================= CONTENT BLOCKS ================= */
+  .blk { margin-bottom: 0.72em; }
+  .blk:last-child { margin-bottom: 0; }
+
+  .kicker {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.68em;
+    font-weight: 800;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.28em;
+  }
+  .cont-bar {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.66em;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding-bottom: 0.35em;
+    margin-bottom: 0.65em;
+    border-bottom: 1px dashed var(--border);
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .card-title {
+    font-family: 'Lora', Georgia, serif;
+    font-size: 1.32em;
+    font-weight: 700;
+    line-height: 1.24;
+    color: var(--espresso);
+    margin-bottom: 0.32em;
+  }
+  .title-rule {
+    width: 44px;
+    height: 3px;
+    background: var(--accent);
+    border-radius: 2px;
+    margin-bottom: 0.55em;
+  }
+
+  /* Cover Page */
+  .cover-view {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+  }
+  .cover-img-frame {
+    width: auto;
+    height: 62%;
+    max-height: 410px;
+    aspect-ratio: 5 / 7;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 14px 32px rgba(24, 14, 8, 0.35);
+    border: 1px solid var(--border);
+    background: #24160F;
+  }
+  .cover-img-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .cover-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+  .edition-badge {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 10.5px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+  .cover-author {
+    font-family: 'Lora', serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--espresso);
+  }
+  .start-btn {
+    margin-top: 2px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    background: var(--accent);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 9px;
+    padding: 9px 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(180, 83, 9, 0.3);
+  }
+
+  /* Before -> After Strip */
+  .ba-strip {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 0.58em 0.72em;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.8em;
+    line-height: 1.42;
+  }
+  .ba-row + .ba-row {
+    margin-top: 0.36em;
+    padding-top: 0.36em;
+    border-top: 1px dashed var(--border);
+  }
+  .ba-tag {
+    display: inline-block;
+    font-weight: 800;
+    font-size: 0.84em;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-right: 5px;
+  }
+  .ba-before { color: var(--fail); }
+  .ba-after { color: var(--pass); }
+
+  /* Eligibility Pills */
+  .elig-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .elig-pill {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.7em;
+    font-weight: 700;
+    padding: 0.24em 0.58em;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .elig-pass { color: var(--pass); background: var(--pass-bg); }
+  .elig-warn { color: var(--warn); background: var(--warn-bg); }
+  .elig-fail { color: var(--fail); background: var(--fail-bg); }
+
+  /* Prose */
+  .prose {
+    font-family: 'Lora', Georgia, serif;
+    font-size: 0.94em;
+    line-height: 1.54;
+    color: var(--ink);
+  }
+
+  /* Tables */
+  .tbl-wrap {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  table.data-tbl {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.74em;
+    line-height: 1.34;
+    font-variant-numeric: tabular-nums;
+  }
+  .data-tbl th {
+    background: var(--espresso);
+    color: var(--paper);
+    text-align: left;
+    padding: 0.45em 0.55em;
+    font-weight: 700;
+  }
+  .data-tbl td {
+    padding: 0.42em 0.55em;
+    border-top: 1px solid var(--border);
+    vertical-align: top;
+    color: var(--ink);
+  }
+  .data-tbl tr:nth-child(even) td {
+    background: var(--card);
+  }
+  .cell-pass { color: var(--pass); font-weight: 700; }
+  .cell-fail { color: var(--fail); font-weight: 700; }
+
+  /* SVG Plate */
+  .svg-wrap { width: 100%; }
+  .book-svg { width: 100%; height: auto; display: block; }
+
+  /* Script / Copy Action Block */
+  .script-box {
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    overflow: hidden;
+  }
+  .script-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 0.42em 0.68em;
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+  }
+  .script-label {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.69em;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    color: var(--espresso);
+    text-transform: uppercase;
+  }
+  .copy-btn {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.7em;
+    font-weight: 700;
+    background: var(--accent);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 0.28em 0.65em;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .copy-btn:active { transform: scale(0.95); }
+  .script-body {
+    padding: 0.6em 0.72em;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.78em;
+    line-height: 1.46;
+    color: var(--ink);
+    white-space: pre-wrap;
+  }
+
+  /* Trap Callout */
+  .trap-box {
+    background: var(--fail-bg);
+    border-left: 3.5px solid var(--fail);
+    border-radius: 0 8px 8px 0;
+    padding: 0.55em 0.72em;
+  }
+  .trap-title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.71em;
+    font-weight: 800;
+    letter-spacing: 0.07em;
+    color: var(--fail);
+    text-transform: uppercase;
+    margin-bottom: 0.22em;
+  }
+  .trap-text {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.79em;
+    line-height: 1.42;
+    color: var(--ink);
+  }
+
+  /* Note Box */
+  .note-box {
+    background: var(--accent-soft);
+    border-left: 3.5px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 0.55em 0.72em;
+  }
+  .note-title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.72em;
+    font-weight: 800;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.22em;
+  }
+  .note-text {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.79em;
+    line-height: 1.44;
+    color: var(--ink);
+  }
+
+  /* Checklist & 3-Step Execution Stack */
+  .stack-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 0.55em 0.72em;
+  }
+  .stack-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 0.42em;
+  }
+  .stack-title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.73em;
+    font-weight: 800;
+    color: var(--espresso);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .stack-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3em;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.79em;
+    line-height: 1.4;
+    color: var(--ink);
+  }
+  .stack-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .chk-dot {
+    color: var(--pass);
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+
+  /* Quick Start Routes */
+  .routes-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  .route-card {
+    text-align: left;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.52em 0.62em;
+    cursor: pointer;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--ink);
+    transition: border-color 0.15s ease;
+  }
+  .route-card:hover { border-color: var(--accent); }
+  .route-lbl {
+    font-size: 0.78em;
+    font-weight: 800;
+    color: var(--accent);
+    margin-bottom: 2px;
+  }
+  .route-desc {
+    font-size: 0.7em;
+    line-height: 1.32;
+    color: var(--muted);
+  }
+
+  /* TOC Page List */
+  .toc-engine-hdr {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.69em;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-top: 0.45em;
+    margin-bottom: 0.22em;
+  }
+  .toc-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: none;
+    border-bottom: 1px dotted var(--border);
+    padding: 0.34em 0.15em;
+    cursor: pointer;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.78em;
+    color: var(--ink);
+  }
+  .toc-row:hover { color: var(--accent); }
+  .toc-pg {
+    font-weight: 700;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    flex-shrink: 0;
+  }
+
+  /* Drawers & Modals */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(12, 8, 5, 0.56);
+    z-index: 500;
+    display: none;
+    align-items: flex-end;
+    justify-content: center;
+  }
+  .modal-backdrop.open { display: flex; }
+  @media (min-width: 640px) {
+    .modal-backdrop { align-items: center; padding: 20px; }
+  }
+  .modal-sheet {
+    width: 100%;
+    max-width: 480px;
+    max-height: 82dvh;
+    background: var(--paper);
+    color: var(--ink);
+    border-radius: 16px 16px 0 0;
+    border: 1px solid var(--border);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  @media (min-width: 640px) {
+    .modal-sheet { border-radius: 14px; }
+  }
+  .modal-head {
+    padding: 13px 16px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+  .modal-head h3 { font-size: 14.5px; font-weight: 800; color: var(--espresso); }
+  .modal-body {
+    padding: 14px 16px 18px 16px;
+    overflow-y: auto;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  /* Settings Controls */
+  .ctrl-group { margin-bottom: 15px; }
+  .ctrl-group:last-child { margin-bottom: 0; }
+  .ctrl-label {
+    font-size: 11.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-bottom: 7px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .seg-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+  }
+  .seg-row.cols-3 { grid-template-columns: repeat(3, 1fr); }
+  .seg-btn {
+    padding: 8px 6px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--ink);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: center;
+  }
+  .seg-btn.active {
+    background: var(--accent);
+    color: #FFFFFF;
+    border-color: var(--accent);
+  }
+  .range-full {
+    width: 100%;
+    accent-color: var(--accent);
+  }
+
+  /* Search */
+  .search-input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 9px;
+    border: 1.5px solid var(--border);
+    background: var(--card);
+    color: var(--ink);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    margin-bottom: 10px;
+    outline: none;
+  }
+  .search-input:focus { border-color: var(--accent); }
+  .search-item {
+    width: 100%;
+    text-align: left;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 9px 11px;
+    margin-bottom: 7px;
+    cursor: pointer;
+    color: var(--ink);
+  }
+  .search-item:hover { border-color: var(--accent); }
+  .search-item-title { font-size: 13px; font-weight: 700; color: var(--espresso); margin-bottom: 3px; }
+  .search-item-snip { font-size: 11.5px; color: var(--muted); line-height: 1.38; }
+  .search-item-pg { font-size: 10.5px; font-weight: 800; color: var(--accent); margin-top: 3px; }
+
+  /* Tabs inside TOC modal */
+  .tab-bar {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+  .tab-btn {
+    flex: 1;
+    padding: 7px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--ink);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .tab-btn.active {
+    background: var(--accent);
+    color: #FFFFFF;
+    border-color: var(--accent);
+  }
+
+  /* Toast */
+  #toast {
+    position: fixed;
+    bottom: 66px;
+    left: 50%;
+    transform: translateX(-50%) translateY(14px);
+    background: #2D1D14;
+    color: #FAF6EE;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 999px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.3);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    z-index: 950;
+  }
+  #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  /* Hidden Measure Sandbox for True Zero-Scroll Reflow */
+  #measure-sandbox {
+    position: fixed;
+    left: -99999px;
+    top: 0;
+    visibility: hidden;
+    pointer-events: none;
+    font-family: 'Lora', Georgia, serif;
+    font-size: calc(15px * var(--font-scale));
+    line-height: 1.52;
+  }
+</style>
+</head>
+<body>
+<div id="warm-overlay"></div>
+<div id="dim-overlay"></div>
+
+<div class="app-shell">
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="back-link" href="../../index.html" aria-label="Back to V-Books">← V-Books</a>
+      <span class="book-mini-title">The MSME Growth Playbook</span>
+    </div>
+    <div class="topbar-right">
+      <button class="icon-btn" id="btn-toc" title="Table of Contents &amp; Bookmarks">☰ TOC</button>
+      <button class="icon-btn" id="btn-search" title="Search Book">🔍</button>
+      <button class="icon-btn" id="btn-aa" title="Reading Comfort &amp; Layout">Aa</button>
+      <button class="icon-btn ribbon-btn" id="btn-bookmark" title="Bookmark Page">🔖</button>
+    </div>
+  </header>
+
+  <main class="stage-wrap" id="stage-wrap">
+    <button class="nav-edge nav-prev" id="edge-prev" aria-label="Previous Page">‹</button>
+    <div class="book-spread" id="book-spread"></div>
+    <button class="nav-edge nav-next" id="edge-next" aria-label="Next Page">›</button>
+  </main>
+
+  <footer class="bottombar">
+    <button class="nav-pill" id="btn-prev">← Prev</button>
+    <div class="scrubber-wrap">
+      <input type="range" id="page-slider" min="1" max="1" value="1" aria-label="Jump to page">
+      <div class="page-counter" id="page-counter">Page 1 of 1</div>
+    </div>
+    <button class="nav-pill" id="btn-next">Next →</button>
+  </footer>
+</div>
+
+<!-- TOC & Bookmarks Modal -->
+<div class="modal-backdrop" id="modal-toc">
+  <div class="modal-sheet">
+    <div class="modal-head">
+      <h3>Contents &amp; Bookmarks</h3>
+      <button class="icon-btn" data-close="modal-toc">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="tab-bar">
+        <button class="tab-btn active" id="tab-toc-all">All Chapters</button>
+        <button class="tab-btn" id="tab-toc-bm">Saved Bookmarks</button>
+      </div>
+      <div id="toc-modal-list"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Full-Book Search Modal -->
+<div class="modal-backdrop" id="modal-search">
+  <div class="modal-sheet">
+    <div class="modal-head">
+      <h3>Search Playbook</h3>
+      <button class="icon-btn" data-close="modal-search">✕</button>
+    </div>
+    <div class="modal-body">
+      <input type="search" id="search-input" class="search-input" placeholder="Try: 45 day, CGTMSE, trader, TReDS, GeM, trademark...">
+      <div id="search-results"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Aa Comfort & Spread Settings Modal -->
+<div class="modal-backdrop" id="modal-aa">
+  <div class="modal-sheet">
+    <div class="modal-head">
+      <h3>Paperwhite Comfort Suite</h3>
+      <button class="icon-btn" data-close="modal-aa">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="ctrl-group">
+        <div class="ctrl-label"><span>Theme</span></div>
+        <div class="seg-row" id="theme-btns">
+          <button class="seg-btn" data-theme-val="paperwhite">Paperwhite</button>
+          <button class="seg-btn" data-theme-val="outdoor">Outdoor</button>
+          <button class="seg-btn" data-theme-val="sepia">Sepia</button>
+          <button class="seg-btn" data-theme-val="night">Night</button>
+        </div>
+      </div>
+
+      <div class="ctrl-group">
+        <div class="ctrl-label"><span>Font Size (Zero-Scroll Reflow)</span><span id="lbl-font">100%</span></div>
+        <input type="range" id="rng-font" class="range-full" min="76" max="140" step="4" value="100">
+      </div>
+
+      <div class="ctrl-group">
+        <div class="ctrl-label"><span>Page Layout</span></div>
+        <div class="seg-row cols-3" id="spread-btns">
+          <button class="seg-btn" data-spread-val="auto">Auto</button>
+          <button class="seg-btn" data-spread-val="2">2-Page Book</button>
+          <button class="seg-btn" data-spread-val="1">1-Page</button>
+        </div>
+      </div>
+
+      <div class="ctrl-group">
+        <div class="ctrl-label"><span>Warm Light Filter</span><span id="lbl-warm">0</span></div>
+        <input type="range" id="rng-warm" class="range-full" min="0" max="24" step="1" value="0">
+      </div>
+
+      <div class="ctrl-group">
+        <div class="ctrl-label"><span>Bedtime Dimmer</span><span id="lbl-dim">100%</span></div>
+        <input type="range" id="rng-dim" class="range-full" min="45" max="100" step="5" value="100">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="toast">Copied to clipboard</div>
+<div id="measure-sandbox"></div>
+
+<script>
+const READER_VERSION = "v1.0";
+const STORAGE_KEY = "vbooks_msme_growth_v1";
+const COVER_URI = "../../covers/msme-growth-playbook.jpg";
+const BOOK = {"meta": {"id": "msme-growth-playbook", "title": "The MSME Growth Playbook", "subtitle": "Turn Your Udyam Registration Into Faster Payments, Collateral-Free Capital & Bigger Buyers", "author": "Raghav B Joshi", "category": "Business & Sales Playbooks", "version": "v1.0", "storageKey": "vbooks_msme_growth_v1", "cover": "../../covers/msme-growth-playbook.jpg", "access": "free"}, "sections": [{"id": "cover", "type": "cover", "engine": "Cover", "kicker": "V-BOOKS • BUSINESS & SALES PLAYBOOKS", "title": "The MSME Growth Playbook"}, {"id": "intro", "type": "intro", "engine": "Orientation", "kicker": "START HERE • HOW TO USE THIS PLAYBOOK", "title": "Stop Treating Udyam Like a Framed Wall Certificate", "blocks": [{"type": "beforeAfter", "before": "You download a free Udyam PDF, save it in a folder, wait 110 days for buyer payments, and pledge family property for high-interest business loans.", "after": "You turn one Udyam number into four live profit engines: legal clarity, 45-day cash protection, collateral-free bank credit, and institutional buyers."}, {"type": "prose", "text": "Most guides on MSME schemes fail because they read like ministry circulars—dumping 40 acronyms without telling you which ones actually apply to a shop owner, service firm, or factory floor. This playbook is organized in the exact sequence you protect and grow cash in 2026."}, {"type": "routes", "title": "Pick Your Fast-Start Route (1-Tap Jump)", "items": [{"label": "Factory / Manufacturer", "desc": "Limits → 45-Day Shield → CGTMSE → GeM & ZED", "target": "ch-1"}, {"label": "Service Provider / Agency", "desc": "Udyam Setup → Invoice Clauses → MUDRA → 50% TM Rebate", "target": "ch-2"}, {"label": "Retail / Wholesale Trader", "desc": "The Trader Rule → CGTMSE ₹10Cr → Bank-Ready Folder", "target": "ch-2-2"}, {"label": "Payment Stuck > 45 Days!", "desc": "45-Day Tax Weapon → 3-Tier WhatsApp Scripts → Samadhaan", "target": "ch-3"}]}, {"type": "note", "title": "Built for 2026 Indian Law", "text": "Updated for Notification S.O. 1364(E) revised investment & turnover limits (effective April 1, 2025), Section 37(2)(g) of the Income-tax Act, 2025 (formerly Section 43B(h)), the ₹10 Crore CGTMSE guarantee ceiling, MUDRA Tarun Plus (₹20 Lakh), the ₹5 Lakh Udyam Micro Credit Card, and the ₹250 Crore mandatory TReDS onboarding rule."}]}, {"id": "toc", "type": "toc", "engine": "Contents", "kicker": "INTERACTIVE TABLE OF CONTENTS", "title": "The 4 Growth Engines & Desk Toolkit"}, {"id": "ch-1", "type": "card", "engine": "Engine 1: Identity & Eligibility", "kicker": "CHAPTER 01 • CARD 1.1", "title": "The New MSME Playfield (2026 Composite Limits)", "blocks": [{"type": "beforeAfter", "before": "You assume your ₹8 Cr turnover business is 'too big' for Micro benefits—or fear growing past ₹5 Cr will kill your MSME privileges.", "after": "Under the April 2025 revision, Micro runs up to ₹10 Cr turnover and Small up to ₹100 Cr—letting you scale 2x–2.5x without losing protection."}, {"type": "eligibility", "tags": [{"label": "Micro", "status": "pass"}, {"label": "Small", "status": "pass"}, {"label": "Medium", "status": "pass"}, {"label": "Manufacturers", "status": "pass"}, {"label": "Services", "status": "pass"}, {"label": "Traders (PSL/Credit)", "status": "warn"}]}, {"type": "svg", "svg": "<svg viewBox=\"0 0 520 195\" class=\"book-svg\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"2026 MSME Composite Threshold Ladder\">\n  <rect x=\"2\" y=\"2\" width=\"516\" height=\"191\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\" stroke-width=\"1.2\"/>\n  <text x=\"20\" y=\"26\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"var(--accent)\" letter-spacing=\"1\">PLATE 1 • 2026 COMPOSITE CLASSIFICATION (EFFECTIVE APRIL 1, 2025)</text>\n  <!-- Micro -->\n  <rect x=\"20\" y=\"42\" width=\"148\" height=\"114\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--pass)\" stroke-width=\"1.5\"/>\n  <rect x=\"20\" y=\"42\" width=\"148\" height=\"24\" rx=\"8\" fill=\"var(--pass)\"/>\n  <text x=\"94\" y=\"58\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">MICRO</text>\n  <text x=\"94\" y=\"88\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--muted)\">Plant &amp; Machinery</text>\n  <text x=\"94\" y=\"104\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"var(--ink)\">Up to ₹2.5 Cr</text>\n  <text x=\"94\" y=\"126\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--muted)\">Annual Turnover*</text>\n  <text x=\"94\" y=\"142\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"var(--pass)\">Up to ₹10 Cr</text>\n  <!-- Small -->\n  <rect x=\"186\" y=\"42\" width=\"148\" height=\"114\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/>\n  <rect x=\"186\" y=\"42\" width=\"148\" height=\"24\" rx=\"8\" fill=\"var(--accent)\"/>\n  <text x=\"260\" y=\"58\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">SMALL</text>\n  <text x=\"260\" y=\"88\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--muted)\">Plant &amp; Machinery</text>\n  <text x=\"260\" y=\"104\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"var(--ink)\">Up to ₹25 Cr</text>\n  <text x=\"260\" y=\"126\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--muted)\">Annual Turnover*</text>\n  <text x=\"260\" y=\"142\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"var(--accent)\">Up to ₹100 Cr</text>\n  <!-- Medium -->\n  <rect x=\"352\" y=\"42\" width=\"148\" height=\"114\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--espresso)\" stroke-width=\"1.5\"/>\n  <rect x=\"352\" y=\"42\" width=\"148\" height=\"24\" rx=\"8\" fill=\"var(--espresso)\"/>\n  <text x=\"426\" y=\"58\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"var(--paper)\">MEDIUM</text>\n  <text x=\"426\" y=\"88\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--muted)\">Plant &amp; Machinery</text>\n  <text x=\"426\" y=\"104\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"var(--ink)\">Up to ₹125 Cr</text>\n  <text x=\"426\" y=\"126\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--muted)\">Annual Turnover*</text>\n  <text x=\"426\" y=\"142\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"var(--espresso)\">Up to ₹500 Cr</text>\n  <text x=\"20\" y=\"178\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--muted)\">*Composite rule: Crossing EITHER limit moves you up. Export turnover is 100% EXCLUDED from turnover ceilings.</text>\n</svg>"}, {"type": "prose", "text": "Effective April 1, 2025 (Notification S.O. 1364(E)), India raised investment ceilings by 2.5× and turnover ceilings by 2× across every tier. Both Manufacturing and Services follow the exact same composite table—there is no separate limit anymore."}, {"type": "table", "headers": ["Tier", "Investment (WDV)", "Annual Turnover", "Biggest Advantage"], "rows": [["Micro", "Up to ₹2.5 Cr", "Up to ₹10 Cr", "45-day tax shield, ₹5L card, MUDRA, 80% ZED"], ["Small", "Up to ₹25 Cr", "Up to ₹100 Cr", "45-day tax shield, ₹10Cr CGTMSE, GeM L1+15%"], ["Medium", "Up to ₹125 Cr", "Up to ₹500 Cr", "Export guarantee, TReDS seller, 50% ZED"]]}, {"type": "prose", "text": "Two hidden gems inside the math: First, 'Investment' is calculated on Written Down Value (WDV) from your ITR—excluding land, building, furniture, and pollution-control equipment. Second, 100% of your Export Turnover is excluded when calculating whether you crossed ₹10 Cr, ₹100 Cr, or ₹500 Cr."}, {"type": "trap", "title": "THE COMPOSITE CEILING TRAP", "text": "You must stay under BOTH ceilings to remain in a tier. If your machinery WDV is only ₹1.2 Cr (Micro), but your domestic turnover hits ₹12 Cr, you automatically upgrade to Small. Also: if you run three units under one single PAN, their investment and turnover are clubbed together."}, {"type": "stack", "title": "3-Step Tier Verification Stack", "steps": ["1. Open your latest ITR Balance Sheet and note Plant & Machinery WDV (exclude land/building).", "2. Take GST annual domestic turnover (subtract zero-rated export turnover).", "3. Match both figures to Plate 1—your higher tier is your official 2026 MSME class."]}]}, {"id": "ch-1-2", "type": "card", "engine": "Engine 1: Identity & Eligibility", "kicker": "CHAPTER 01 • CARD 1.2", "title": "The 3-Year Protection Buffer & Auto-Sync Rules", "blocks": [{"type": "beforeAfter", "before": "You intentionally hold back billing in March because you heard crossing the Micro or Small ceiling cancels all MSME benefits immediately.", "after": "You grow aggressively knowing the law gives you a 3-year non-tax benefit buffer after an upward graduation."}, {"type": "eligibility", "tags": [{"label": "Micro → Small", "status": "pass"}, {"label": "Small → Medium", "status": "pass"}, {"label": "ITR/GST Linked", "status": "pass"}]}, {"type": "prose", "text": "Udyam is directly wired into CBDT (Income Tax) and GSTN databases. Every year after you file your ITR and GST returns, the Udyam portal automatically pulls your latest WDV and turnover to refresh your classification—no manual renewal fee is ever required."}, {"type": "table", "headers": ["Movement Direction", "When New Tier Takes Effect", "What Happens to Benefits"], "rows": [["Upward (e.g., Micro → Small)", "1 year after close of the FY of crossing", "You keep non-tax benefits of the LOWER category for 3 years from upward change."], ["Downward (e.g., Medium → Small)", "From April 1 of the next Financial Year", "You gain Small-tier protections from the next FY once portal updates."]]}, {"type": "trap", "title": "THE TAX-BENEFIT EXCEPTION", "text": "The 3-year buffer covers NON-TAX benefits (like priority lending, subsidies, and tender perks). However, once you officially graduate from Small to Medium, the 45-day payment tax disallowance under Section 37(2)(g) stops applying—always check your current Udyam certificate date before citing it to buyers."}, {"type": "stack", "title": "Annual Udyam Hygiene Stack", "steps": ["1. Log in to udyamregistration.gov.in every October after ITR filing.", "2. Download the refreshed Udyam PDF showing the latest financial year's tier.", "3. Email the updated certificate to your top 20 B2B buyers and bank RM."]}]}, {"id": "ch-2", "type": "card", "engine": "Engine 1: Identity & Eligibility", "kicker": "CHAPTER 02 • CARD 2.1", "title": "Zero-Scam Udyam Setup (Free in 10 Minutes)", "blocks": [{"type": "beforeAfter", "before": "You Google 'MSME registration', click the top sponsored ad, and pay ₹2,500–₹4,999 to a private agency for a free 10-minute government form.", "after": "You register directly on udyamregistration.gov.in for ₹0—or use the Udyam Assist Platform if you are an informal micro business without GST."}, {"type": "eligibility", "tags": [{"label": "Proprietorship", "status": "pass"}, {"label": "Partnership / LLP", "status": "pass"}, {"label": "Pvt Ltd / OPC", "status": "pass"}, {"label": "Informal (No GST)", "status": "pass"}]}, {"type": "prose", "text": "There is only ONE official Udyam portal in India: udyamregistration.gov.in. It is 100% paperless, self-declaration based, and completely free. Registration generates a permanent 16-character Udyam Registration Number (URN) format: UDYAM-XX-00-0000000 with a verifiable QR code."}, {"type": "prose", "text": "What if you run a small home unit, street enterprise, or micro workshop below the GST threshold with no ITR yet? Register free through the Udyam Assist Platform (UAP) via your bank or Common Service Centre (CSC) to get an Udyam Assist Certificate (UAC)—valid for Priority Sector Lending and MUDRA credit."}, {"type": "checklist", "title": "10-Minute Official Udyam Setup Checklist", "items": ["Owner / Managing Partner / Director Aadhaar Number (mobile OTP linked)", "Enterprise PAN (mandatory for all Udyam registrations)", "GSTIN (mandatory only if you are liable to register under CGST Act)", "Primary Bank Account Number & IFSC Code", "Exact 5-digit NIC Codes for every major activity (Manufacturing, Services, or Trading)", "Number of employees (Male / Female / Others) & Plant/Machinery WDV"]}, {"type": "trap", "title": "THE FAKE '.ORG' / '.IN' PORTAL SCAM", "text": "Scam sites rank above Google organic results with names like 'udyam-msme-online.org' or 'msme-registration.in' and charge ₹1,999 to ₹4,999. Rule of thumb: If the URL does not end in '.gov.in' or asks for a credit card/UPI fee, close the tab immediately."}, {"type": "stack", "title": "Clean Udyam Launch Stack", "steps": ["1. Open udyamregistration.gov.in (verify the .gov.in padlock).", "2. Complete Aadhaar + PAN OTP verification and add all active business units/branches under one URN.", "3. Print the QR Certificate and paste the URN into your Tally/Zoho invoice template the same day."]}]}, {"id": "ch-2-2", "type": "card", "engine": "Engine 1: Identity & Eligibility", "kicker": "CHAPTER 02 • CARD 2.2", "title": "The Trader Rule: Manufacturers vs. Services vs. Dealers", "blocks": [{"type": "beforeAfter", "before": "A hardware dealer threatens a buyer with 'MSME 45-day tax disallowance'—only to get embarrassed by the buyer's CA because pure traders are excluded.", "after": "You know the exact legal boundary of NIC codes 45/46/47 and focus 100% on the schemes your business genuinely qualifies for."}, {"type": "eligibility", "tags": [{"label": "Manufacturers (Full)", "status": "pass"}, {"label": "Services (Full)", "status": "pass"}, {"label": "Pure Traders (Credit/PSL)", "status": "warn"}]}, {"type": "prose", "text": "In July 2021, the Ministry of MSME allowed Retail and Wholesale Traders (NIC Codes 45, 46, and 47) onto the Udyam portal—specifically for Priority Sector Lending (PSL) and credit guarantee access. Mixing up Trader privileges with Manufacturer/Service privileges is the #1 mistake Indian business owners make."}, {"type": "table", "headers": ["MSME Benefit / Scheme", "Manufacturer", "Service Unit", "Retail / Wholesale Trader"], "rows": [["Priority Sector Bank Loans & MUDRA", "ELIGIBLE", "ELIGIBLE", "ELIGIBLE"], ["CGTMSE Collateral-Free Loan Cover", "ELIGIBLE (₹10Cr)", "ELIGIBLE (₹10Cr)", "ELIGIBLE (Retail/Wholesale)"], ["45-Day Payment Tax Shield (Sec 37(2)(g))", "ELIGIBLE (M/S)", "ELIGIBLE (M/S)", "NOT ELIGIBLE"], ["MSME Samadhaan Payment Arbitration", "ELIGIBLE (M/S)", "ELIGIBLE (M/S)", "NOT ELIGIBLE"], ["GeM EMD Waiver & L1+15% Preference", "ELIGIBLE (M/S)", "ELIGIBLE (M/S)", "NOT ELIGIBLE (Resellers)"], ["PMEGP Setup Subsidy / ZED Quality", "ELIGIBLE", "ELIGIBLE (PMEGP)", "NOT ELIGIBLE"]]}, {"type": "prose", "text": "Hybrid Business Rule: What if you both manufacture/assemble (or provide AMC/installation services) AND trade finished goods? List BOTH NIC codes on your Udyam certificate—and keep separate invoice series or clear line items. The 45-day payment shield and Samadhaan cover your manufactured goods and services, not pure trading resale bills."}, {"type": "trap", "title": "THE WRONG MAJOR-ACTIVITY SELECTION", "text": "Many factories that also sell spare parts accidentally pick 'Trading' as their Major Activity during Udyam signup—blocking themselves from Samadhaan, GeM EMD waivers, and subsidies! Check your Udyam PDF today: if you manufacture, assemble, or deliver services, ensure the right NIC code is marked accurately."}, {"type": "stack", "title": "NIC & Eligibility Audit Stack", "steps": ["1. Open your Udyam PDF and check the 'Major Activity' and 5-digit NIC table.", "2. If you do assembly, fabrication, repair, or installation alongside sales, update NIC codes online for free.", "3. If you are a pure trader/dealer, skip Chapters 3 & 6 subsidies and go straight to CGTMSE (Ch 5) & Bank Readiness (Ch 7)."]}]}, {"id": "ch-3", "type": "card", "engine": "Engine 2: Cash-Flow & Payment Shield", "kicker": "CHAPTER 03 • CARD 3.1", "title": "The 45-Day Payment Weapon (Income-Tax Act, 2025)", "blocks": [{"type": "beforeAfter", "before": "Big corporate buyers stretch your ₹6 Lakh invoice to 90–120 days while you borrow at 14% OD interest just to pay staff and GST.", "after": "Buyers prioritize your bill before Day 45 because delaying past March 31 costs them their entire income-tax expense deduction plus 3× RBI Bank Rate compound interest."}, {"type": "eligibility", "tags": [{"label": "Micro Mfg/Service", "status": "pass"}, {"label": "Small Mfg/Service", "status": "pass"}, {"label": "Medium Enterprise", "status": "fail"}, {"label": "Pure Traders", "status": "fail"}]}, {"type": "prose", "text": "Under Section 15 of the MSMED Act, 2006—supercharged by Section 37(2)(g) of the Income-tax Act, 2025 (effective April 1, 2026; formerly Section 43B(h) of the 1961 Act)—any buyer purchasing goods or services from a registered Micro or Small manufacturer/service provider MUST pay within the statutory deadline."}, {"type": "table", "headers": ["Agreement Status", "Legal Max Deadline", "If Unpaid Past Deadline on March 31"], "rows": [["No Written Agreement", "15 Days from acceptance", "Buyer's entire purchase expense is DISALLOWED for tax in that FY (taxed at ~25%–30%!)."], ["Written Agreement (PO / Invoice)", "Agreed days, MAX 45 Days", "Even a written 60- or 90-day PO clause is ILLEGAL—45 days strictly overrides it."], ["Late Payment Interest (Sec 16)", "From Day 16 / Day 46", "Buyer owes 3× RBI Bank Rate compounded monthly (e.g. 17.25% p.a. at 5.75% Bank Rate)—non-deductible!"]]}, {"type": "prose", "text": "Additional Corporate Pressure (Form MSME-1): Specified companies with dues to Micro or Small suppliers unpaid beyond 45 days must report every overdue vendor by name to the Registrar of Companies (RoC) twice a year (by October 31 and April 30). CFOs hate appearing on Form MSME-1."}, {"type": "trap", "title": "THE 'MARCH 31 GRACE PERIOD' MYTH", "text": "Unlike GST or PF, paying a Micro/Small supplier in July before filing ITR does NOT save the buyer's deduction if the bill was already overdue on March 31! Conversely, an invoice accepted on March 20 with a written 45-day term falls due on May 4—so it is NOT overdue on March 31."}, {"type": "stack", "title": "45-Day Leverage Activation Stack", "steps": ["1. Email your Udyam Certificate to every B2B client's Accounts Payable team once a year.", "2. Print your URN, Micro/Small tier, and 'Payment strictly within 30/45 days' on every quotation and tax invoice.", "3. Send the polite Day-35 & Day-43 reminders from Toolkit 2 before accounts close each quarter."]}]}, {"id": "ch-3-2", "type": "card", "engine": "Engine 2: Cash-Flow & Payment Shield", "kicker": "CHAPTER 03 • CARD 3.2", "title": "Bulletproofing Invoices & Escalating via MSME Samadhaan", "blocks": [{"type": "beforeAfter", "before": "When a buyer refuses to pay, you have no signed delivery proof, no written credit terms, and lawyers quote ₹50,000 just to start a civil suit.", "after": "Every invoice carries airtight statutory wording—and stubborn defaulters face fast, online MSEFC conciliation/arbitration via MSME Samadhaan."}, {"type": "eligibility", "tags": [{"label": "Micro Mfg/Service", "status": "pass"}, {"label": "Small Mfg/Service", "status": "pass"}, {"label": "Medium / Traders", "status": "fail"}]}, {"type": "prose", "text": "The law counts 15/45 days from the 'Day of Acceptance'—or 'Day of Deemed Acceptance' if the buyer raises no written objection regarding quality or quantity within 15 days of delivery. That makes signed Delivery Challans, e-Way bills, or email acceptance confirmations worth their weight in gold."}, {"type": "script", "label": "COPY-PASTE INVOICE FOOTER CLAUSE", "btnText": "Copy Clause", "text": "MSME STATUTORY DECLARATION: We are a registered [Micro / Small] Enterprise under the MSMED Act, 2006 (Udyam Reg. No: [UDYAM-XX-00-0000000]). Any quality or quantity objection must be communicated in writing within 15 days of delivery. Payment is strictly due within [30 / 45] days of acceptance. Delayed payments attract statutory compound interest at 3x the RBI Bank Rate (Sec 16, MSMED Act) and tax disallowance under Section 37(2)(g) of the Income-tax Act, 2025 (formerly Sec 43B(h))."}, {"type": "prose", "text": "When polite follow-ups fail past Day 60, file online at samadhaan.msme.gov.in. Once you upload the PO/work order, tax invoice, delivery proof, and ledger, the portal automatically notifies the buyer and routes the case to your state's Micro & Small Enterprise Facilitation Council (MSEFC)—which aims to resolve disputes within 90 days. Buyers wishing to challenge an MSEFC award in court must deposit 75% of the award amount upfront!"}, {"type": "trap", "title": "THE POST-DATED UDYAM TRAP", "text": "Supreme Court rulings have clarified that MSMED Act Section 18 (Samadhaan) jurisdiction requires you to have held valid Udyam registration ON THE DATE of entering the contract or supplying the goods/services. Registering AFTER a dispute begins will not cover past unpaid invoices."}, {"type": "stack", "title": "Samadhaan Evidence Folder Stack", "steps": ["1. Save 4 PDFs per major B2B order: Purchase Order, Tax Invoice (with URN), Signed LR/Delivery Proof, and Email/WhatsApp reminder trail.", "2. Send a formal 15-day pre-Samadhaan notice (Toolkit 2, Tier 3) before filing—60% of buyers settle at this stage.", "3. File online at samadhaan.msme.gov.in using your Udyam OTP and track MSEFC hearing dates."]}]}, {"id": "ch-4", "type": "card", "engine": "Engine 2: Cash-Flow & Payment Shield", "kicker": "CHAPTER 04 • CARD 4.1", "title": "Turn Unpaid Invoices Into 48-Hour Cash (TReDS)", "blocks": [{"type": "beforeAfter", "before": "You fear pushing a major corporate client on the 45-day law will hurt your relationship, so you silently suffer a cash crunch.", "after": "You onboard onto TReDS, get paid in 24–48 hours at the corporate buyer's low borrowing rate—non-recourse, with zero debt on your books."}, {"type": "eligibility", "tags": [{"label": "Micro", "status": "pass"}, {"label": "Small", "status": "pass"}, {"label": "Medium", "status": "pass"}, {"label": "B2B Suppliers", "status": "pass"}]}, {"type": "svg", "svg": "<svg viewBox=\"0 0 520 170\" class=\"book-svg\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"TReDS 48-Hour Invoice Discounting Flow\">\n  <rect x=\"2\" y=\"2\" width=\"516\" height=\"166\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\" stroke-width=\"1.2\"/>\n  <text x=\"18\" y=\"24\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--accent)\" letter-spacing=\"1\">PLATE 2 • HOW TReDS TURNS A 90-DAY INVOICE INTO 48-HOUR CASH</text>\n  <!-- Step 1 -->\n  <rect x=\"16\" y=\"42\" width=\"106\" height=\"84\" rx=\"7\" fill=\"var(--paper)\" stroke=\"var(--border)\" stroke-width=\"1.2\"/>\n  <text x=\"69\" y=\"61\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"var(--accent)\">1. UPLOAD</text>\n  <text x=\"69\" y=\"80\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--ink)\">MSME uploads</text>\n  <text x=\"69\" y=\"94\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--ink)\">GST invoice on</text>\n  <text x=\"69\" y=\"108\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--muted)\">RXIL / M1 / IM</text>\n  <path d=\"M124 84 L138 84\" stroke=\"var(--accent)\" stroke-width=\"2\" marker-end=\"url(#arr)\"/>\n  <!-- Step 2 -->\n  <rect x=\"142\" y=\"42\" width=\"106\" height=\"84\" rx=\"7\" fill=\"var(--paper)\" stroke=\"var(--border)\" stroke-width=\"1.2\"/>\n  <text x=\"195\" y=\"61\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"var(--accent)\">2. ACCEPT</text>\n  <text x=\"195\" y=\"80\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--ink)\">Big buyer</text>\n  <text x=\"195\" y=\"94\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--ink)\">(₹250Cr+/CPSE)</text>\n  <text x=\"195\" y=\"108\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--muted)\">confirms bill</text>\n  <path d=\"M250 84 L264 84\" stroke=\"var(--accent)\" stroke-width=\"2\"/>\n  <!-- Step 3 -->\n  <rect x=\"268\" y=\"42\" width=\"106\" height=\"84\" rx=\"7\" fill=\"var(--paper)\" stroke=\"var(--border)\" stroke-width=\"1.2\"/>\n  <text x=\"321\" y=\"61\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"var(--accent)\">3. BANKS BID</text>\n  <text x=\"321\" y=\"80\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--ink)\">Financiers bid</text>\n  <text x=\"321\" y=\"94\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--ink)\">low rate using</text>\n  <text x=\"321\" y=\"108\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--muted)\">buyer's rating</text>\n  <path d=\"M376 84 L390 84\" stroke=\"var(--pass)\" stroke-width=\"2\"/>\n  <!-- Step 4 -->\n  <rect x=\"394\" y=\"42\" width=\"110\" height=\"84\" rx=\"7\" fill=\"var(--paper)\" stroke=\"var(--pass)\" stroke-width=\"1.6\"/>\n  <text x=\"449\" y=\"61\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"var(--pass)\">4. PAID 48H</text>\n  <text x=\"449\" y=\"80\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--ink)\">Cash hits bank</text>\n  <text x=\"449\" y=\"94\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"var(--pass)\">Non-Recourse</text>\n  <text x=\"449\" y=\"108\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--muted)\">Zero debt added</text>\n  <text x=\"18\" y=\"150\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" fill=\"var(--muted)\">On due date, the corporate buyer settles directly with the winning bank—your credit limit stays untouched.</text>\n</svg>"}, {"type": "prose", "text": "TReDS (Trade Receivables Discounting System) is an RBI-regulated digital marketplace—operated by platforms like RXIL, M1xchange, Invoicemart, and C2treds—where banks and NBFCs compete to buy your approved corporate invoices early."}, {"type": "prose", "text": "Game-Changing 2025–2026 Mandate: The MSME Ministry lowered the mandatory TReDS onboarding threshold from ₹500 Crore down to ₹250 Crore annual turnover (plus ALL Central Public Sector Enterprises). Thousands of mid-large private companies and PSUs are now legally required to be on TReDS—meaning your biggest buyers are likely already listed!"}, {"type": "table", "headers": ["Feature", "Traditional Bank OD / CC", "TReDS Invoice Discounting"], "rows": [["Collateral Required?", "Usually property / FD / stock", "ZERO collateral (relies on buyer's credit)"], ["Who Bears Default Risk?", "You (Full Recourse)", "The Financier (WITHOUT Recourse to MSME)"], ["Typical Discount Rate", "10.5% – 15% p.a.", "7.5% – 10.5% p.a. (buyer-grade pricing)"], ["Impact on Your Debt Ratio", "Increases debt on Balance Sheet", "Off-balance-sheet receivable sale (cleaner ratios)"]]}, {"type": "trap", "title": "THE 'BUYER WON'T AGREE' ASSUMPTION", "text": "Many MSMEs never ask their corporate clients for their TReDS ID because they assume the buyer will refuse. In reality, TReDS helps the corporate buyer stay compliant with Section 37(2)(g) and mandatory ₹250 Cr onboarding while preserving their working capital cycle—it is a genuine win-win."}, {"type": "stack", "title": "TReDS Fast-Cash Stack", "steps": ["1. Check which of your B2B buyers exceed ₹250 Cr turnover or are PSUs/CPSEs.", "2. Ask their Accounts Payable desk which TReDS platform they use (RXIL, M1xchange, or Invoicemart).", "3. Register as an MSME Seller on that exact platform—most waive or minimize MSME onboarding fees."]}]}, {"id": "ch-4-2", "type": "card", "engine": "Engine 2: Cash-Flow & Payment Shield", "kicker": "CHAPTER 04 • CARD 4.2", "title": "TReDS Onboarding & Clean Invoice Hygiene", "blocks": [{"type": "beforeAfter", "before": "You upload an invoice on TReDS, and it sits rejected for 14 days because your GST invoice number or PO reference doesn't match the buyer's ERP.", "after": "Your invoices match GSTR-1 cleanly, get accepted within 48 hours, and settle straight into your current account with automatic bank bidding."}, {"type": "eligibility", "tags": [{"label": "Udyam Registered", "status": "pass"}, {"label": "Active GSTIN", "status": "pass"}, {"label": "Corporate / PSU Buyers", "status": "pass"}]}, {"type": "checklist", "title": "TReDS Seller KYC Kit (Keep Ready as PDFs)", "items": ["Valid Udyam Registration Certificate (latest financial year)", "Entity PAN Card & GST Registration Certificate", "Cancelled Cheque + Bank Account Verification Letter", "Promoter / Partner / Director Aadhaar & PAN KYC", "Partnership Deed / MoA-AoA + Board Resolution (for Companies/LLPs)", "Digital Signature Certificate (DSC) or Aadhaar e-Sign for platform agreement"]}, {"type": "prose", "text": "Mid-Sized Buyer Unlock: Even if a buyer is not AAA-rated, RBI now permits insurance companies and CGTMSE-backed credit guarantee coverage on TReDS—allowing more financiers to bid on invoices raised against solid mid-market buyers at competitive rates."}, {"type": "trap", "title": "THE GST MISMATCH REJECTION", "text": "If your uploaded TReDS invoice amount, GSTIN, PO number, or credit-note adjustment differs by even ₹1 from your GSTR-1/e-Invoice, the buyer's ERP auto-rejects it. Always match PO line items and upload clean e-Invoices on the exact day of dispatch."}, {"type": "stack", "title": "48-Hour Settlement Discipline Stack", "steps": ["1. Send the TReDS Buyer Request email from Toolkit 3 to your top 5 corporate accounts.", "2. Upload Factoring Unit (FU) immediately after goods acceptance with exact PO & e-Invoice numbers.", "3. Compare live bids from competing banks on the dashboard and click Accept—funds arrive T+1."]}]}, {"id": "ch-5", "type": "card", "engine": "Engine 3: Collateral-Free Capital & Subsidies", "kicker": "CHAPTER 05 • CARD 5.1", "title": "Micro Working Capital: ₹5L Udyam Card & MUDRA (Up to ₹20L)", "blocks": [{"type": "beforeAfter", "before": "You swipe personal credit cards at 36%–42% APR or borrow from local moneylenders at 2% per month to buy urgent stock or raw material.", "after": "You tap collateral-free institutional credit starting with the ₹5 Lakh Udyam Micro Credit Card and PM MUDRA loans scaling all the way to ₹20 Lakh."}, {"type": "eligibility", "tags": [{"label": "Micro Units", "status": "pass"}, {"label": "Non-Farm Business", "status": "pass"}, {"label": "Manufacturers", "status": "pass"}, {"label": "Services", "status": "pass"}, {"label": "Traders / Shops", "status": "pass"}]}, {"type": "svg", "svg": "<svg viewBox=\"0 0 520 185\" class=\"book-svg\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Stage-Matched Collateral-Free MSME Funding Ladder\">\n  <rect x=\"2\" y=\"2\" width=\"516\" height=\"181\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\" stroke-width=\"1.2\"/>\n  <text x=\"18\" y=\"24\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--accent)\" letter-spacing=\"1\">PLATE 3 • THE COLLATERAL-FREE FUNDING LADDER (₹50K → ₹20 CR)</text>\n  <!-- Bar 1 -->\n  <rect x=\"18\" y=\"122\" width=\"88\" height=\"44\" rx=\"6\" fill=\"var(--pass)\" fill-opacity=\"0.18\" stroke=\"var(--pass)\" stroke-width=\"1.3\"/>\n  <text x=\"62\" y=\"140\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"var(--pass)\">Up to ₹5L</text>\n  <text x=\"62\" y=\"155\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9\" fill=\"var(--ink)\">Udyam Card /</text>\n  <text x=\"62\" y=\"164\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"8.5\" fill=\"var(--muted)\">Mudra Shishu-Kishor</text>\n  <!-- Bar 2 -->\n  <rect x=\"116\" y=\"102\" width=\"88\" height=\"64\" rx=\"6\" fill=\"var(--pass)\" fill-opacity=\"0.24\" stroke=\"var(--pass)\" stroke-width=\"1.3\"/>\n  <text x=\"160\" y=\"124\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"var(--pass)\">₹5L – ₹20L</text>\n  <text x=\"160\" y=\"140\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9.5\" fill=\"var(--ink)\">Mudra Tarun</text>\n  <text x=\"160\" y=\"154\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9\" fill=\"var(--muted)\">&amp; Tarun Plus</text>\n  <!-- Bar 3 -->\n  <rect x=\"214\" y=\"80\" width=\"90\" height=\"86\" rx=\"6\" fill=\"var(--warn)\" fill-opacity=\"0.16\" stroke=\"var(--warn)\" stroke-width=\"1.3\"/>\n  <text x=\"259\" y=\"102\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"var(--warn)\">Up to ₹50L</text>\n  <text x=\"259\" y=\"119\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9.5\" fill=\"var(--ink)\">PMEGP New Unit</text>\n  <text x=\"259\" y=\"133\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9\" fill=\"var(--muted)\">15%–35% Subsidy</text>\n  <text x=\"259\" y=\"148\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"8.5\" fill=\"var(--muted)\">(₹20L Services)</text>\n  <!-- Bar 4 -->\n  <rect x=\"314\" y=\"58\" width=\"92\" height=\"108\" rx=\"6\" fill=\"var(--accent)\" fill-opacity=\"0.16\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"80\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--accent)\">Up to ₹10 Cr</text>\n  <text x=\"360\" y=\"98\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9.5\" fill=\"var(--ink)\">CGTMSE Cover</text>\n  <text x=\"360\" y=\"113\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9\" fill=\"var(--muted)\">Micro &amp; Small</text>\n  <text x=\"360\" y=\"127\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9\" fill=\"var(--muted)\">+ Retail/Wholesale</text>\n  <text x=\"360\" y=\"141\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9\" fill=\"var(--muted)\">Traders Covered</text>\n  <!-- Bar 5 -->\n  <rect x=\"416\" y=\"40\" width=\"88\" height=\"126\" rx=\"6\" fill=\"var(--espresso)\" fill-opacity=\"0.14\" stroke=\"var(--espresso)\" stroke-width=\"1.5\"/>\n  <text x=\"460\" y=\"64\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--espresso)\">Up to ₹20 Cr</text>\n  <text x=\"460\" y=\"82\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9.5\" fill=\"var(--ink)\">Exporter MSME</text>\n  <text x=\"460\" y=\"97\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9\" fill=\"var(--muted)\">Term Loan</text>\n  <text x=\"460\" y=\"111\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9\" fill=\"var(--muted)\">Guarantee Cover</text>\n  <text x=\"460\" y=\"128\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"8.5\" fill=\"var(--muted)\">(Well-run units)</text>\n</svg>"}, {"type": "prose", "text": "Two purpose-built tools sit at the base of the 2026 funding ladder: First, the Customized Micro Enterprise Credit Card offering up to a ₹5 Lakh working-capital credit facility specifically for Udyam-registered micro businesses (with 10 lakh cards rolled out in Year 1 via public and commercial banks). Second, PM MUDRA Yojana (PMMY)—now expanded to four collateral-free tiers up to ₹20 Lakh."}, {"type": "table", "headers": ["MUDRA Tier", "Loan Ceiling", "Collateral?", "Who It Fits Best"], "rows": [["Shishu", "Up to ₹50,000", "NIL (0% Proc. Fee)", "New micro vendors, home businesses, tool purchases"], ["Kishor", "₹50,001 – ₹5 Lakh", "NIL", "Growing shops, workshops & service units buying inventory"], ["Tarun", "₹5 Lakh – ₹10 Lakh", "NIL", "Established micro units adding machinery or expanding stock"], ["Tarun Plus", "₹10 Lakh – ₹20 Lakh", "NIL", "Repeat borrowers who successfully repaid a prior Tarun loan"]]}, {"type": "trap", "title": "THE 'MUDRA MEANS FREE SUBSIDY' MYTH", "text": "MUDRA is a collateral-free commercial bank loan (typically 9.25%–13.5% p.a. at PSU/private banks)—NOT a grant or subsidy! Never pay an agent claiming they can get you a '35% subsidy on a MUDRA loan.' Apply free through jansamarth.in or directly at your bank branch."}, {"type": "stack", "title": "Micro Credit Activation Stack", "steps": ["1. Visit jansamarth.in → Business Activity Loan → Check Eligibility to compare bank offers digitally.", "2. Ask your existing current-account bank about the ₹5 Lakh Udyam Micro Credit Card for revolving working capital.", "3. If you closed an earlier Tarun loan cleanly, carry the Loan Closure Certificate to unlock Tarun Plus (₹20L)."]}]}, {"id": "ch-5-2", "type": "card", "engine": "Engine 3: Collateral-Free Capital & Subsidies", "kicker": "CHAPTER 05 • CARD 5.2", "title": "Scaling Without Pledging Property: CGTMSE (Up to ₹10 Crore)", "blocks": [{"type": "beforeAfter", "before": "Your business has ₹4 Cr turnover and healthy profits, but the bank refuses a ₹75 Lakh CC limit unless you mortgage your family house.", "after": "You use the enhanced ₹10 Crore CGTMSE Credit Guarantee Cover—where the government-backed trust guarantees 75%–85% of your loan so the bank doesn't need property collateral."}, {"type": "eligibility", "tags": [{"label": "Micro Units", "status": "pass"}, {"label": "Small Units", "status": "pass"}, {"label": "Retail/Wholesale Traders", "status": "pass"}, {"label": "Medium Units", "status": "fail"}]}, {"type": "prose", "text": "CGTMSE (Credit Guarantee Fund Trust for Micro and Small Enterprises, jointly set up by the Ministry of MSME and SIDBI) is the most underused wealth-builder in India. Effective April 2025, the guarantee ceiling doubled from ₹5 Crore to ₹10 Crore per borrower—covering BOTH Term Loans (machinery/expansion) and Working Capital (Cash Credit / Overdraft)."}, {"type": "table", "headers": ["Borrower Category / Feature", "Guarantee Coverage", "Key Advantage"], "rows": [["Standard Micro & Small (Mfg / Services)", "75% – 85% of sanctioned limit", "Zero third-party guarantee or property mortgage up to ₹10 Cr"], ["Women / SC-ST / NER / ZED-Certified Units", "Up to 85%–90% + Fee Concession", "Lower annual guarantee fee & higher lender comfort"], ["Retail & Wholesale Traders", "Covered (Standard CGTMSE rules)", "Dealers & distributors can unlock collateral-free CC/OD limits"], ["Hybrid Security Model", "Partial Collateral + CGTMSE", "Pledge partial security you have; CGTMSE covers the uncovered balance"]]}, {"type": "prose", "text": "Important Cost Transparency: CGTMSE charges a modest Annual Guarantee Fee (AGF, typically starting around 0.37%–1.35% p.a. depending on loan slab and category, with rebates for women and ZED units). Paying ~0.8% extra per year is dramatically smarter than stalling growth or risking your home."}, {"type": "trap", "title": "THE 'YOU HAVE TO APPLY TO CGTMSE YOURSELF' TRAP", "text": "Borrowers cannot apply directly on cgtmse.in. Your BANK (or eligible NBFC/SFB) applies for CGTMSE cover on your behalf after appraising your cash flows. Many junior branch officers avoid CGTMSE out of habit—you must explicitly request a 'CGTMSE-covered MSME sanction' in writing."}, {"type": "stack", "title": "CGTMSE Approval Stack", "steps": ["1. Confirm your enterprise is Micro or Small with valid Udyam and clean CIBIL (≥700) / CMR (1–4).", "2. Route 100% of business sales through one primary bank account for 6–12 months to build cash-flow proof.", "3. Submit your 7-Document Folder (Ch 7) along with the CGTMSE Pitch Script from Toolkit 3."]}]}, {"id": "ch-6", "type": "card", "engine": "Engine 3: Collateral-Free Capital & Subsidies", "kicker": "CHAPTER 06 • CARD 6.1", "title": "Setup Subsidies Without the Myths: PMEGP (15%–35%)", "blocks": [{"type": "beforeAfter", "before": "An existing shop owner wastes 4 months and ₹15,000 on a consultant trying to get a 35% PMEGP subsidy—only to get rejected because PMEGP is strictly for NEW units.", "after": "You know the exact eligibility gates of PMEGP and use it cleanly when launching a new manufacturing/service venture—or use PMEGP Second Loan for expansion."}, {"type": "eligibility", "tags": [{"label": "Brand-New Mfg (≤₹50L)", "status": "pass"}, {"label": "Brand-New Service (≤₹20L)", "status": "pass"}, {"label": "Existing Units (1st Loan)", "status": "fail"}, {"label": "Pure Trading", "status": "fail"}]}, {"type": "prose", "text": "Prime Minister's Employment Generation Programme (PMEGP), administered via KVIC (kviconline.gov.in), offers a genuine government Margin Money Subsidy of 15% to 35% on project cost—locked in a 3-year TDR (Term Deposit Receipt) at the bank and adjusted directly against your loan principal after successful operation."}, {"type": "table", "headers": ["Applicant Category", "Own Contribution", "Urban Subsidy", "Rural Subsidy"], "rows": [["General Category", "10% of project cost", "15%", "25%"], ["Special (Women, SC/ST, OBC, Minorities, Ex-Servicemen, PwD, NER)", "5% of project cost", "25%", "35%"]]}, {"type": "prose", "text": "Project Cost Caps: Up to ₹50 Lakh for Manufacturing units and up to ₹20 Lakh for Service units (minimum 8th-pass education required for projects above ₹10L manufacturing / ₹5L service). Existing successful PMEGP or MUDRA units with 3 years of profitable track record can apply for a PMEGP 2nd Loan up to ₹1 Crore (manufacturing) / ₹25 Lakh (services) with 15%–20% subsidy!"}, {"type": "trap", "title": "THE 'FREE CASH IN HAND' & EXISTING-UNIT TRAP", "text": "PMEGP subsidy is NEVER paid in cash into your savings account—it sits in a bank TDR for 3 years and reduces your loan principal after physical verification. Also, never buy machinery before bank sanction, or your project becomes an 'existing unit' and loses subsidy eligibility!"}, {"type": "stack", "title": "Clean PMEGP Application Stack", "steps": ["1. Confirm the proposed unit is brand-new (manufacturing or eligible service—not pure retail trading).", "2. Prepare a realistic Project Report (DPR) with genuine machinery quotations from GST-registered vendors.", "3. Apply online directly at kviconline.gov.in (KVIC / KVIB / DIC agency) and complete the mandatory online EDP training."]}]}, {"id": "ch-6-2", "type": "card", "engine": "Engine 3: Collateral-Free Capital & Subsidies", "kicker": "CHAPTER 06 • CARD 6.2", "title": "Upgrade Subsidies for Running Units: ZED & LEAN", "blocks": [{"type": "beforeAfter", "before": "You assume government subsidies only exist for new startups—missing up to 80%–100% quality certification subsidies and bank interest concessions for your running business.", "after": "You take the free ZED Pledge, unlock subsidized Bronze/Silver/Gold certification, cut shop-floor waste with LEAN, and leverage ZED for cheaper credit and GeM preference."}, {"type": "eligibility", "tags": [{"label": "Micro (80% Subsidy)", "status": "pass"}, {"label": "Small (60% Subsidy)", "status": "pass"}, {"label": "Medium (50% Subsidy)", "status": "pass"}, {"label": "Women-Owned (100%)", "status": "pass"}, {"label": "Manufacturers", "status": "pass"}]}, {"type": "prose", "text": "If your manufacturing unit is already operating, skip PMEGP and activate two high-ROI quality & efficiency programs under the MSME Champions scheme: ZED (Zero Defect Zero Effect) and the MSME Competitive (LEAN) Scheme."}, {"type": "table", "headers": ["Program", "Subsidy Structure", "Tangible Business Payoff"], "rows": [["ZED Certification (zed.msme.gov.in)", "Micro 80% • Small 60% • Medium 50% • Women MSMEs 100% (+10% SC/ST/NER)", "Joining reward on Bronze; 0.25%–0.50% bank loan interest concession + CGTMSE fee rebate + GeM/PSU preference."], ["MSME LEAN Scheme (lean.msme.gov.in)", "Up to 90% Govt contribution for Basic / Intermediate / Advanced handholding", "Consultant-led reduction in scrap, rework, energy waste, and inventory blockage (often boosting net margin 3%–8%)."]]}, {"type": "prose", "text": "Why ZED Bronze Is a No-Brainer: Taking the online ZED Pledge is free and opens a joining reward that makes Bronze certification virtually zero-cost for Micro and Women-owned units—immediately placing a verified Ministry of MSME quality badge on your company profile, GeM account, and bank loan file."}, {"type": "trap", "title": "THE EXPIRING JOINING REWARD TRAP", "text": "Your ZED joining reward is valid for only 1 year after taking the ZED Pledge. Don't take the pledge and forget it—complete Bronze assessment within 30 days so the certificate starts working for your bank renewal and tenders."}, {"type": "stack", "title": "Quality & Margin Upgrade Stack", "steps": ["1. Log in to zed.msme.gov.in with your Udyam number and take the free ZED Pledge.", "2. Complete ZED Bronze certification (5 simple compliance parameters) within 30 days.", "3. Submit your ZED certificate to your bank manager during annual CC/OD renewal to request an interest-rate & CGTMSE-fee concession."]}]}, {"id": "ch-7", "type": "card", "engine": "Engine 3: Collateral-Free Capital & Subsidies", "kicker": "CHAPTER 07 • CARD 7.1", "title": "The 7-Document 'Bank-Ready' Folder", "blocks": [{"type": "beforeAfter", "before": "You walk into a bank branch asking 'Sir, can I get a ₹25 Lakh MSME loan?' with half-printed statements—and get brushed off for 3 months.", "after": "You hand the Branch Manager a clean, self-reconciled 7-Document Yes Folder that answers every credit-underwriting question in 10 minutes."}, {"type": "eligibility", "tags": [{"label": "All MSMEs", "status": "pass"}, {"label": "Manufacturers", "status": "pass"}, {"label": "Services", "status": "pass"}, {"label": "Traders / Dealers", "status": "pass"}]}, {"type": "prose", "text": "Banks do not reject MSMEs because they hate small businesses—they reject files that create audit risk for the Branch Manager. Credit managers score five silent signals: (1) GST sales matching bank credits, (2) zero cheque/ECS bounces, (3) CIBIL ≥ 700 and CIBIL MSME Rank (CMR) 1 to 4, (4) positive net worth/DSCR ≥ 1.25, and (5) clear end-use of funds."}, {"type": "checklist", "title": "The 7-Document 'Yes' Folder (Carry Physical + 1 Clean PDF)", "items": ["1. Latest Udyam Registration Certificate + GST Registration + Shop Act / Trade License", "2. Last 12 Months Bank Statements (ALL business current accounts, downloaded directly as bank PDFs)", "3. GSTR-3B Annual Summary vs. Bank Credit Reconciliation Sheet (shows sales are real & banked)", "4. Last 2–3 Years ITRs, Computation, Audited/Provisional Balance Sheet & P&L", "5. Promoter CIBIL Report (target ≥700) + CIBIL MSME Rank (CMR) + Existing Loan Sanction Letters", "6. Purpose Proof: GST Machinery Quotation (for Term Loan) OR Top 10 Debtors/Stock Summary (for CC/OD)", "7. Crisp 1-Page Executive Business Note (Who we serve, 3-year revenue trend, exact limit needed & ROI)"]}, {"type": "trap", "title": "THE CASH-SALES & CHEQUE-BOUNCE KILLER", "text": "Two habits kill 70% of collateral-free MSME loans overnight: (a) routing business sales into a personal savings account or cash drawer (so the bank thinks your turnover is fake), and (b) letting even 2–3 inward cheques/EMIs bounce in 6 months. Keep 100% of revenue flowing through one current account and maintain a clean 6-month buffer."}, {"type": "stack", "title": "30-Day Bankability Polish Stack", "steps": ["1. Pull your personal CIBIL and fix any old settled/wrong overdue entries immediately.", "2. Ask your CA for a 1-page GSTR-3B vs. Bank Credit match table for the last 12 months.", "3. Write your 1-Page Business Note answering: How much? Why now? How does cash flow repay it?"]}]}, {"id": "ch-7-2", "type": "card", "engine": "Engine 3: Collateral-Free Capital & Subsidies", "kicker": "CHAPTER 07 • CARD 7.2", "title": "How to Negotiate With a Branch Manager (Zero Stalling)", "blocks": [{"type": "beforeAfter", "before": "The branch manager says 'Collateral is mandatory for ₹30 Lakh' or sits on your verbal request for 6 weeks without logging it.", "after": "You apply digitally via JanSamarth + branch acknowledgment, quote CGTMSE/RBI collateral-free norms calmly, and secure transparent time-bound action."}, {"type": "eligibility", "tags": [{"label": "Micro Units", "status": "pass"}, {"label": "Small Units", "status": "pass"}, {"label": "Traders (CGTMSE/MUDRA)", "status": "pass"}]}, {"type": "prose", "text": "RBI Master Directions on Lending to MSMEs strictly prohibit banks from demanding collateral on loans up to ₹10 Lakh for Micro & Small Enterprises (and MUDRA loans up to ₹20 Lakh under Tarun Plus). Above ₹10 Lakh, CGTMSE empowers banks to sanction up to ₹10 Crore without property security."}, {"type": "table", "headers": ["What the Banker Says", "What It Really Means", "Your Calm Pro Response"], "rows": [["'Give us property collateral.'", "It's easier for their internal approval.", "'I prefer CGTMSE guarantee cover; I'm happy to bear the CGTMSE fee and keep my full GST turnover with this branch.'"], ["'Leave your papers, we'll see.'", "Not logged in system—will gather dust.", "'Please issue an Application Acknowledgment / JanSamarth tracking ID so I can supply any missing papers fast.'"], ["'Your rate is 13.5%.'", "Default card rate without negotiation.", "'Here are my ZED certificate, CMR rank, and 2 competing quotes—can we price this closer to EBLR + 1.5%?'"]]}, {"type": "trap", "title": "THE SINGLE-BANK LOYALTY TRAP", "text": "Never wait 60 days on one silent branch. Submit your JanSamarth digital profile to 2–3 banks (your existing bank + one PSU MSME-focused branch + one private/SIDBI-linked lender). Competition alone routinely shaves 1.0%–2.0% off your interest rate."}, {"type": "stack", "title": "Zero-Stall Loan Follow-Up Stack", "steps": ["1. Log your application on jansamarth.in first so you hold an official digital reference number.", "2. Email the Bank Manager CGTMSE Pitch (Toolkit 3) attaching your 7-Document PDF.", "3. If a branch asks for informal 'extra documents' repeatedly, request a single consolidated written Deficiency Memo."]}]}, {"id": "ch-8", "type": "card", "engine": "Engine 4: Big Buyers & Scale", "kicker": "CHAPTER 08 • CARD 8.1", "title": "The 25% Public Procurement Advantage (GeM & PSUs)", "blocks": [{"type": "beforeAfter", "before": "You assume government and PSU tenders are rigged for massive companies with ₹5 Lakh EMD deposits and 10-year turnover history.", "after": "You unlock mandatory 25% MSE procurement quotas, ₹0 EMD waivers, and the L1 + 15% Price Preference to win recurring institutional orders."}, {"type": "eligibility", "tags": [{"label": "Micro Mfg/Service", "status": "pass"}, {"label": "Small Mfg/Service", "status": "pass"}, {"label": "Women / SC-ST MSEs", "status": "pass"}, {"label": "Pure Resellers/Traders", "status": "fail"}]}, {"type": "prose", "text": "Under the Public Procurement Policy for Micro and Small Enterprises, every Central Ministry, Department, and Central Public Sector Enterprise (CPSE) MUST purchase at least 25% of its annual goods and services from MSEs—with dedicated sub-targets of 4% from SC/ST-owned MSEs and 3% from Women-owned MSEs, plus 358 items reserved exclusively for MSEs."}, {"type": "table", "headers": ["MSE Tender Perk", "How It Helps You Win", "Who Qualifies"], "rows": [["EMD & Tender Fee Waiver", "Bid on ₹10L–₹2Cr tenders without locking ₹2L–₹5L in Earnest Money.", "Micro & Small Manufacturers & Service Providers (Udyam verified)"], ["L1 + 15% Purchase Preference", "If a large company bids L1 and your bid is within +15% of L1, you get offered up to 25% of the order if you match L1!", "Micro & Small Manufacturers & Service Providers"], ["Prior Turnover / Experience Relaxation", "Many tenders relax strict past-turnover norms for MSEs & DPIIT Startups (subject to quality/tech specs).", "Micro & Small Units meeting technical specs"]]}, {"type": "trap", "title": "THE TRADER EMD-WAIVER DISQUALIFICATION", "text": "A crucial legal boundary: Public Procurement Policy perks (EMD exemption & L1+15% preference) apply ONLY to goods you MANUFACTURE or SERVICES you deliver—NOT to pure traders reselling another brand's product on GeM. Claiming MSE EMD exemption as a reseller leads to instant technical disqualification or GeM suspension."}, {"type": "stack", "title": "Institutional Buyer Readiness Stack", "steps": ["1. Check if your products/services appear on the 358 MSE-reserved item list or active GeM categories.", "2. Verify your Udyam certificate clearly shows Manufacturing or Services NIC codes before claiming EMD waivers.", "3. Pair Udyam with ZED Bronze certification to stand out in PSU technical evaluations."]}]}, {"id": "ch-8-2", "type": "card", "engine": "Engine 4: Big Buyers & Scale", "kicker": "CHAPTER 08 • CARD 8.2", "title": "GeM Seller Onboarding & Profitable Bidding Discipline", "blocks": [{"type": "beforeAfter", "before": "You register on GeM, upload 3 blurry product photos, bid blindly at rock-bottom prices, and lose money on freight and delayed acceptance.", "after": "You build a verified GeM OEM/Seller catalog, target high-margin Custom/BOQ bids in your region, and protect margins with landed-cost math."}, {"type": "eligibility", "tags": [{"label": "Manufacturers (OEM)", "status": "pass"}, {"label": "Service Providers", "status": "pass"}, {"label": "Authorized Resellers", "status": "warn"}]}, {"type": "prose", "text": "Government e-Marketplace (gem.gov.in) is India's unified digital procurement portal covering Central Ministries, Railways, Defence, PSUs, and State Governments. Both MSE manufacturers/service providers AND authorized resellers/traders can sell on GeM—just follow the exact rules for your seller type."}, {"type": "checklist", "title": "Clean GeM Seller Launch Checklist", "items": ["Register free at gem.gov.in using Aadhaar/PAN + link your Udyam Number during profile setup", "Complete Caution Money deposit (slab based on turnover) so your account is active for bidding", "If you manufacture your own brand, apply for the OEM Panel (MSEs enjoy Vendor Assessment exemptions/relief on many categories)", "Upload crystal-clear product specs, GST HSN codes, test reports, and pan-India or state-specific delivery zones", "Start with 5 local/regional bids (within 300 km) before bidding on remote states where freight eats your margin"]}, {"type": "trap", "title": "THE 'WIN AT ANY PRICE' LANDED-COST TRAP", "text": "GeM prices MUST be all-inclusive (product + GST + packing + insured delivery + installation + GeM transaction charge). Never quote your ex-factory wholesale rate on GeM! Calculate your true landed floor price first—and walk away from any bid below it."}, {"type": "stack", "title": "Profitable GeM Formula Stack", "steps": ["1. Landed Floor Price = Base Cost + Packing + Freight + GST + 2% Buffer + Target Margin.", "2. Filter GeM bids daily by your State + HSN/Category + MSE Purchase Preference.", "3. Deliver on time, upload CRAC (Consignee Receipt & Acceptance Certificate), and protect your 4.5★+ GeM seller rating."]}]}, {"id": "ch-9", "type": "card", "engine": "Engine 4: Big Buyers & Scale", "kicker": "CHAPTER 09 • CARD 9.1", "title": "Digital Reach (ONDC TEAM) & 50% Trademark Fee Rebates", "blocks": [{"type": "beforeAfter", "before": "You pay 20%–30% commissions to closed marketplaces and delay registering your brand trademark because government fees look expensive.", "after": "You onboard onto ONDC with NSIC-backed TEAM support and lock down your brand Trademark at a flat 50% government fee discount using your Udyam certificate."}, {"type": "eligibility", "tags": [{"label": "Micro Units", "status": "pass"}, {"label": "Small Units", "status": "pass"}, {"label": "Medium Units", "status": "fail"}]}, {"type": "prose", "text": "Lever 1 — 50% Trademark & 80% Patent Fee Rebate: Under the Trade Marks Rules, standard companies pay ₹9,000 per class (e-filing) for Form TM-A (new trademark) or TM-R (renewal). Simply attaching your Micro or Small Udyam certificate cuts EVERY government trademark fee in half—to ₹4,500 per class! For Patents, eligible small entities receive up to an 80% fee reduction compared to large entities."}, {"type": "table", "headers": ["IP Filing Form (E-Filing)", "Large / Medium Entity", "Micro & Small (With Udyam)", "Instant Cash Saved"], "rows": [["TM-A (New Trademark / Class)", "₹9,000", "₹4,500", "₹4,500 saved (50%)"], ["TM-R (10-Year Renewal / Class)", "₹9,000", "₹4,500", "₹4,500 saved (50%)"], ["Multi-Class Brand (3 Classes)", "₹27,000", "₹13,500", "₹13,500 saved immediately"]]}, {"type": "prose", "text": "Lever 2 — ONDC via MSME TEAM Initiative (team.msme.gov.in): Implemented by NSIC under the RAMP programme (current term running through March 31, 2027), TEAM helps 5 lakh Micro & Small manufacturers and service units (50% earmarked for women-owned MSEs) go live on the Open Network for Digital Commerce—providing onboarding, cataloguing, account management, packaging design (via IIP), and logistics support paid through empanelled ONDC Seller Network Participants."}, {"type": "trap", "title": "THE MEDIUM-TIER TRADEMARK & TEAM EXCLUSION", "text": "Both the 50% Trademark government fee rebate AND MSME-TEAM incentives apply strictly to Micro and Small enterprises—NOT Medium enterprises. Also, TEAM does not pay cash grants into your bank; support is delivered via empanelled ONDC seller apps, and you still need sharp product photos and competitive pricing to win orders."}, {"type": "stack", "title": "Brand Protection & Digital Reach Stack", "steps": ["1. Search ipindia.gov.in to confirm your brand name is clear in your primary trademark class.", "2. File TM-A attaching your Micro/Small Udyam certificate so you pay ₹4,500 instead of ₹9,000.", "3. If you are a Micro/Small maker or service provider not yet on ONDC, register on team.msme.gov.in before March 2027."]}]}, {"id": "ch-9-2", "type": "card", "engine": "Engine 4: Big Buyers & Scale", "kicker": "CHAPTER 09 • CARD 9.2", "title": "Export Acceleration & ₹20 Crore Exporter Guarantee", "blocks": [{"type": "beforeAfter", "before": "You stay trapped in local price wars because international trade fairs, certifications, and export working capital feel out of reach.", "after": "You grow global revenue tax-efficiently with zero impact on your MSME turnover ceiling, backed by export promotion schemes and up to ₹20 Cr exporter guarantee cover."}, {"type": "eligibility", "tags": [{"label": "Micro Exporters", "status": "pass"}, {"label": "Small Exporters", "status": "pass"}, {"label": "Medium Exporters", "status": "pass"}]}, {"type": "prose", "text": "Remember India's single most generous MSME growth rule: 100% of Export Turnover is excluded from your Udyam turnover ceiling. A Small manufacturer doing ₹40 Cr domestic sales and ₹150 Cr exports STILL remains a Small Enterprise with full domestic MSME benefits!"}, {"type": "table", "headers": ["Export Growth Lever", "What You Get", "Where to Activate"], "rows": [["IEC (Import Export Code)", "Lifetime 10-digit code (matched to PAN) to ship goods or bill foreign services under LUT (0% GST).", "dgft.gov.in (₹500 Govt fee, annual free KYC update)"], ["Exporter Term Loan Guarantee", "Enhanced Credit Guarantee cover up to ₹20 Crore for well-run exporter MSMEs expanding capacity.", "Through your AD-Category Bank / SIDBI"], ["International Cooperation / Export Promotion Mission", "Reimbursement support for overseas trade fairs, international buyer-seller meets, export quality testing & e-commerce export hubs.", "msme.gov.in / Export Promotion Councils (EPCs)"]]}, {"type": "trap", "title": "THE UN-UPDATED IEC DEACTIVATION TRAP", "text": "Even though your IEC never expires, DGFT requires a 2-minute free annual confirmation between April and June every year. Missing it auto-deactivates your IEC at customs—halting shipments and LUT filings until reactivated."}, {"type": "stack", "title": "First Global Order Stack", "steps": ["1. Get your IEC on dgft.gov.in (15 minutes) and file a GST Letter of Undertaking (LUT) so exports carry 0% upfront IGST.", "2. Join your sector's Export Promotion Council (e.g., EEPC, FIEO, APEDA, EPCH) to access subsidized trade-fair stalls.", "3. Ask your bank's Forex desk for Packing Credit (PCFC/EPC) + ECGC buyer-default cover before shipping big orders."]}]}, {"id": "ch-10", "type": "card", "engine": "Engine 4: Big Buyers & Scale", "kicker": "CHAPTER 10 • CARD 10.1", "title": "The 90-Day MSME Execution Sprint", "blocks": [{"type": "beforeAfter", "before": "You finish reading a great business book, feel inspired for 48 hours, and go right back to old habits on Monday morning.", "after": "You run a crisp 90-day sequence—locking your Udyam shield in Month 1, bankability in Month 2, and new buyers in Month 3."}, {"type": "eligibility", "tags": [{"label": "Manufacturers", "status": "pass"}, {"label": "Services", "status": "pass"}, {"label": "Traders / Dealers", "status": "pass"}]}, {"type": "svg", "svg": "<svg viewBox=\"0 0 520 158\" class=\"book-svg\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"90-Day MSME Execution Sprint\">\n  <rect x=\"2\" y=\"2\" width=\"516\" height=\"154\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\" stroke-width=\"1.2\"/>\n  <text x=\"18\" y=\"24\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--accent)\" letter-spacing=\"1\">PLATE 4 • THE 90-DAY MSME EXECUTION SPRINT</text>\n  <!-- Phase 1 -->\n  <rect x=\"18\" y=\"40\" width=\"152\" height=\"100\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--pass)\" stroke-width=\"1.4\"/>\n  <text x=\"30\" y=\"59\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"var(--pass)\">DAYS 1–30: SHIELD</text>\n  <text x=\"30\" y=\"78\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9.5\" fill=\"var(--ink)\">• Clean Udyam + NIC audit</text>\n  <text x=\"30\" y=\"95\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9.5\" fill=\"var(--ink)\">• Add 45-day invoice clause</text>\n  <text x=\"30\" y=\"112\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9.5\" fill=\"var(--ink)\">• Register on 1 TReDS hub</text>\n  <text x=\"30\" y=\"129\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9.5\" fill=\"var(--muted)\">Result: Cash cycle drops</text>\n  <!-- Phase 2 -->\n  <rect x=\"184\" y=\"40\" width=\"152\" height=\"100\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--accent)\" stroke-width=\"1.4\"/>\n  <text x=\"196\" y=\"59\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"var(--accent)\">DAYS 31–60: CAPITAL</text>\n  <text x=\"196\" y=\"78\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9.5\" fill=\"var(--ink)\">• Build 7-Doc Bank Folder</text>\n  <text x=\"196\" y=\"95\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9.5\" fill=\"var(--ink)\">• Check JanSamarth / CGTMSE</text>\n  <text x=\"196\" y=\"112\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9.5\" fill=\"var(--ink)\">• Take ZED Bronze Pledge</text>\n  <text x=\"196\" y=\"129\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9.5\" fill=\"var(--muted)\">Result: Lower cost credit</text>\n  <!-- Phase 3 -->\n  <rect x=\"350\" y=\"40\" width=\"152\" height=\"100\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--espresso)\" stroke-width=\"1.4\"/>\n  <text x=\"362\" y=\"59\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"var(--espresso)\">DAYS 61–90: SCALE</text>\n  <text x=\"362\" y=\"78\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9.5\" fill=\"var(--ink)\">• Launch GeM seller catalog</text>\n  <text x=\"362\" y=\"95\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9.5\" fill=\"var(--ink)\">• File 50%-off Trademark</text>\n  <text x=\"362\" y=\"112\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9.5\" fill=\"var(--ink)\">• Test ONDC TEAM / Exports</text>\n  <text x=\"362\" y=\"129\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"9.5\" fill=\"var(--muted)\">Result: New buyer engines</text>\n</svg>"}, {"type": "checklist", "title": "90-Day Action Sprint (1-Tap Copy & Paste Into Your Notes)", "items": ["DAYS 1–15: Audit Udyam PDF (verify 2026 tier, NIC codes & latest FY auto-sync) — cost: ₹0", "DAYS 16–30: Paste MSME Statutory Clause into Tally/Zoho invoices + email Udyam PDF to top 20 B2B buyers", "DAYS 31–45: Onboard onto 1 TReDS exchange (for ₹250Cr+/PSU buyers) + start 3-tier Day-35/43/50 collection alerts", "DAYS 46–60: Build your 7-Document Bank-Ready PDF + check eligibility on jansamarth.in for MUDRA / CGTMSE / ₹5L Card", "DAYS 61–75: Take free ZED Pledge (manufacturers) + file 50%-off Brand Trademark (TM-A at ₹4,500/class)", "DAYS 76–90: Launch GeM seller catalog (start with 5 regional bids) + evaluate ONDC TEAM / IEC export track"]}, {"type": "trap", "title": "THE 'TRY ALL 10 SCHEMES AT ONCE' TRAP", "text": "Trying to apply for PMEGP, GeM, ONDC, TReDS, and Exports in the same week creates paperwork burnout. Execute strictly in order: Cash Flow First (Days 1–30) → Capital Second (Days 31–60) → New Buyers Third (Days 61–90)."}, {"type": "stack", "title": "Monday Morning 30-Minute Kickoff", "steps": ["1. Open your Udyam PDF right now and verify your tier + NIC codes.", "2. Copy the Invoice Clause from Toolkit 1 and send it to your billing person/accountant.", "3. Pick ONE stuck invoice or ONE capital need and send the matching script from Toolkit 2 or 3 today."]}]}, {"id": "tk-1", "type": "card", "engine": "Bonus Wing: Instant Desk Toolkit", "kicker": "DESK TOOLKIT 01 • INVOICE & PO CLAUSES", "title": "Ready-to-Paste Legal Clauses (Copy Into Billing Software)", "blocks": [{"type": "prose", "text": "Drop the exact clause that matches your business type into Tally, Zoho Books, Vyapar, or your Word quotation template. Notice that Traders get a dedicated, legally accurate commercial clause so they never cite a rule that doesn't apply to them."}, {"type": "script", "label": "1. MICRO / SMALL MANUFACTURER — GOODS INVOICE CLAUSE", "btnText": "Copy Goods Clause", "text": "MSME DECLARATION (MANUFACTURER): Registered as a [Micro / Small] Enterprise under the MSMED Act, 2006 — Udyam Reg. No: [UDYAM-XX-00-0000000]. Goods are deemed accepted unless written quality/quantity discrepancy is notified within 15 days of receipt. Payment is strictly due within [30 / 45] days from acceptance. Overdue bills attract compound interest at 3x RBI Bank Rate (Sec 16, MSMED Act) and expense disallowance under Section 37(2)(g) of the Income-tax Act, 2025 (formerly Sec 43B(h))."}, {"type": "script", "label": "2. MICRO / SMALL SERVICE PROVIDER — RETAINER / PROJECT CLAUSE", "btnText": "Copy Service Clause", "text": "MSME DECLARATION (SERVICES): [Your Firm Name] is a registered [Micro / Small] Service Enterprise (Udyam Reg. No: [UDYAM-XX-00-0000000]). Deliverables/milestones are deemed accepted if no written revision request is raised within 15 days of submission. Payment is due within [15 / 30 / 45] days of invoice acceptance in compliance with Section 15 of the MSMED Act, 2006 and Section 37(2)(g) of the Income-tax Act, 2025."}, {"type": "script", "label": "3. RETAIL / WHOLESALE TRADER & DEALER — CLEAN CREDIT CLAUSE", "btnText": "Copy Trader Clause", "text": "PAYMENT & CREDIT TERMS: Payment is due strictly within [15 / 30] days from invoice date via NEFT/RTGS/UPI to our registered current account. Overdue invoices beyond the agreed credit period will attract contractual late-payment interest at 18% p.a. and suspension of further credit dispatches. All disputes are subject to [Your City] jurisdiction. (Udyam Reg. No: [UDYAM-XX-00-0000000] — Wholesale/Retail Trade)."}]}, {"id": "tk-2", "type": "card", "engine": "Bonus Wing: Instant Desk Toolkit", "kicker": "DESK TOOLKIT 02 • PAYMENT RECOVERY SCRIPTS", "title": "3-Tier WhatsApp & Email Payment Reminders", "blocks": [{"type": "prose", "text": "Never jump straight to legal threats on Day 32—and never stay silent until Day 95. Use this calm, relationship-safe 3-step escalation ladder (for Micro & Small Manufacturers/Service Providers)."}, {"type": "script", "label": "TIER 1 (DAY 35) — POLITE WHATSAPP / EMAIL CHECK-IN", "btnText": "Copy Tier 1", "text": "Namaste [Buyer Name] ji, hope business is going great. Quick friendly reminder for Invoice #[Inv No.] dated [Date] for ₹[Amount], which reaches its agreed 45-day due date on [Due Date]. Sharing the invoice PDF and our Udyam Certificate below for your accounts team's smooth processing. Could you kindly confirm the tentative payment date? Thank you! — [Your Name], [Your Business]"}, {"type": "script", "label": "TIER 2 (DAY 43) — HELPFUL TAX-DEDUCTION HEADS-UP", "btnText": "Copy Tier 2", "text": "Dear [Accounts Manager / Buyer Name], as a registered [Micro/Small] Enterprise (Udyam: [UDYAM-XX-00-0000000]), our Invoice #[Inv No.] of ₹[Amount] completes its statutory 45-day cycle on [Due Date]. Flagging this proactively so your accounts team avoids year-end expense disallowance under Section 37(2)(g) of the Income-tax Act, 2025 (formerly Sec 43B(h)) and Form MSME-1 overdue reporting. Requesting settlement via NEFT/RTGS or acceptance on TReDS ([Platform Name]) by [Due Date]. Warm regards, [Your Name]"}, {"type": "script", "label": "TIER 3 (DAY 55+) — FORMAL PRE-SAMADHAAN ESCALATION NOTICE", "btnText": "Copy Tier 3", "text": "Subject: Final Settlement Request Prior to MSME Samadhaan Filing — Inv #[Inv No.] (₹[Amount])\n\nDear [Director / Finance Head],\nDespite our reminders on [Dates], Invoice #[Inv No.] dated [Date] for ₹[Amount] (goods/services delivered and accepted without objection on [Delivery Date]) remains unpaid beyond the statutory 45-day limit under Section 15 of the MSMED Act, 2006.\n\nWe value our long-term association and wish to resolve this amicably without statutory proceedings. Kindly clear the principal amount of ₹[Amount] within 10 working days (by [Final Date]), failing which we will be constrained to file an online claim for principal plus statutory compound interest (3x RBI Bank Rate under Sec 16) before the MSEFC via the MSME Samadhaan portal.\n\nRegards,\n[Your Name] | [Your Enterprise] | Udyam: [UDYAM-XX-00-0000000]"}]}, {"id": "tk-3", "type": "card", "engine": "Bonus Wing: Instant Desk Toolkit", "kicker": "DESK TOOLKIT 03 • BANK & TReDS SCRIPTS", "title": "Bank Manager CGTMSE Pitch & Corporate TReDS Request", "blocks": [{"type": "prose", "text": "Two high-leverage emails that immediately signal to bankers and corporate CFOs that you understand institutional processes."}, {"type": "script", "label": "1. BANK MANAGER CGTMSE / MUDRA PITCH EMAIL", "btnText": "Copy Bank Pitch", "text": "Subject: MSME Credit Request (₹[Amount] — CGTMSE / MUDRA Covered) — [Your Business Name]\n\nDear [Branch Manager Name],\nWe are an Udyam-registered [Micro / Small] enterprise ([Manufacturing / Services / Trading]) operating in [City] for [X] years with FY turnover of ₹[Turnover] routed through GST and banking channels.\n\nTo fund [working capital / machinery expansion], we request a [Cash Credit / Term Loan] facility of ₹[Amount] covered under [CGTMSE Guarantee Scheme / PM MUDRA Tarun / Tarun Plus]. We have already logged our eligibility on JanSamarth (Ref ID: [ID]) and attached our complete 7-Document Bank-Ready Folder (Udyam, 12-month bank statements, GSTR-3B reconciliation, 2-year ITRs, CIBIL/CMR summary, and 1-page viability note).\n\nWe are happy to shift 100% of our GST turnover and current-account collections to your branch. Requesting a brief 15-minute review meeting this week and formal application acknowledgment.\n\nWarm regards,\n[Your Name] | [Mobile] | Udyam: [UDYAM-XX-00-0000000]"}, {"type": "script", "label": "2. CORPORATE BUYER TReDS ONBOARDING REQUEST", "btnText": "Copy TReDS Script", "text": "Subject: Enabling TReDS Early Discounting for [Your Business Name] (Udyam Registered MSME)\n\nDear [Accounts Payable / Procurement Team],\nAs an Udyam-registered MSME vendor (URN: [UDYAM-XX-00-0000000]), we would like to align our invoices with your TReDS platform so our working capital stays smooth while your company effortlessly meets statutory MSME payment timelines.\n\nCould you please share which RBI-licensed TReDS exchange you are active on (RXIL / M1xchange / Invoicemart / C2treds) and your Buyer Entity ID / SPOC contact? We will complete our Seller mapping immediately so upcoming invoices can be processed seamlessly.\n\nThank you for your partnership,\n[Your Name] | [Your Business Name]"}]}, {"id": "tk-4", "type": "card", "engine": "Bonus Wing: Instant Desk Toolkit", "kicker": "DESK TOOLKIT 04 • MASTER DECISION MATRIX", "title": "What's Your Problem? → Use This MSME Lever (Official Portals)", "blocks": [{"type": "prose", "text": "Bookmark this page for daily reference. Every URL below is an official Government of India or RBI-regulated platform—zero middlemen, zero scam fees."}, {"type": "table", "headers": ["Your Real Business Problem", "Exact MSME Lever", "Official Portal"], "rows": [["Need official MSME identity (₹0)", "Udyam Registration / UAP", "udyamregistration.gov.in"], ["Buyer holding bill past 45 days", "Sec 37(2)(g) + MSME Samadhaan", "samadhaan.msme.gov.in"], ["Big corporate / PSU pays in 60–90 days", "TReDS Non-Recourse Discounting", "rxil.in / m1xchange.com / invoicemart.com"], ["Need ₹50K–₹20L collateral-free credit", "MUDRA (Shishu–Tarun Plus) / ₹5L Card", "jansamarth.in"], ["Need ₹20L–₹10Cr without property", "CGTMSE Credit Guarantee Cover", "Via Bank / cgtmse.in"], ["Starting a brand-new factory/service", "PMEGP (15%–35% Margin Subsidy)", "kviconline.gov.in"], ["Want lower loan rate + quality badge", "ZED Certification (50%–100% subsidy)", "zed.msme.gov.in"], ["Factory scrap/waste hurting profits", "MSME Competitive LEAN (up to 90%)", "lean.msme.gov.in"], ["Want Govt / PSU institutional orders", "GeM Seller + 25% MSE Preference", "gem.gov.in"], ["Want digital e-commerce onboarding", "MSME TEAM Initiative (ONDC)", "team.msme.gov.in"], ["Need brand Trademark at 50% off", "TM-A Filing (₹4,500 vs ₹9,000)", "ipindia.gov.in"], ["Ready to export & exclude from cap", "IEC + LUT + ₹20Cr Export Guarantee", "dgft.gov.in"]]}, {"type": "note", "title": "A Final Word From Raghav B Joshi", "text": "The biggest gap in Indian small business isn't lack of schemes—it is execution friction. Pick just ONE lever from the table above this week, complete the 3-step stack, and watch your Udyam registration start paying you back every single month. Share this free V-Books edition with a fellow founder, dealer, or shop owner who still treats MSME as a dust-gathering PDF."}]}]};
+
+// ================= STATE & PERSISTENCE =================
+const DEFAULT_STATE = {
+  bookVersion: READER_VERSION,
+  currentPage: 1,
+  totalPages: 1,
+  bookmarks: [],
+  theme: "paperwhite",
+  fontSize: 100,
+  warmLight: 0,
+  dimmer: 100,
+  spreadMode: "auto"
+};
+
+function detectInitialTheme() {
+  try {
+    const shelfTheme = (localStorage.getItem("vbooks_theme_v2") || "").toLowerCase();
+    if (shelfTheme.includes("dark") || shelfTheme.includes("night")) return "night";
+  } catch (e) {}
+  return "paperwhite";
+}
+
+function loadState() {
+  const state = Object.assign({}, DEFAULT_STATE, { theme: detectInitialTheme() });
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) {
+      const saved = JSON.parse(raw);
+      if (saved && typeof saved === "object") {
+        Object.assign(state, saved);
+        // Sync Night Mode if shelf was toggled to dark/night and user hadn't explicitly overridden
+        const shelfTheme = (localStorage.getItem("vbooks_theme_v2") || "").toLowerCase();
+        if (!saved.themeExplicit && (shelfTheme.includes("dark") || shelfTheme.includes("night"))) {
+          state.theme = "night";
+        }
+      }
+    }
+  } catch (e) {}
+  state.bookVersion = READER_VERSION;
+  return state;
+}
+
+const STATE = loadState();
+let LIVE_PAGES = [];
+let SECTION_PAGE_MAP = {};
+let SEARCH_INDEX = [];
+let COPY_REGISTRY = [];
+
+function saveState() {
+  STATE.bookVersion = READER_VERSION;
+  STATE.totalPages = LIVE_PAGES.length || 1;
+  STATE.updatedAt = new Date().toISOString();
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(STATE));
+  } catch (e) {}
+}
+
+// ================= HTML HELPERS =================
+function esc(str) {
+  return String(str == null ? "" : str)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function registerCopy(text) {
+  const idx = COPY_REGISTRY.length;
+  COPY_REGISTRY.push(text);
+  return idx;
+}
+
+function copyText(text) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(() => showToast("Copied to clipboard!")).catch(() => fallbackCopy(text));
+  } else {
+    fallbackCopy(text);
+  }
+}
+
+function fallbackCopy(text) {
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  ta.style.position = "fixed";
+  ta.style.opacity = "0";
+  document.body.appendChild(ta);
+  ta.focus();
+  ta.select();
+  try {
+    document.execCommand("copy");
+    showToast("Copied to clipboard!");
+  } catch (e) {
+    showToast("Select and copy manually");
+  }
+  document.body.removeChild(ta);
+}
+
+let toastTimer = null;
+function showToast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), 1900);
+}
+
+// ================= BLOCK RENDERER =================
+function renderBlockHTML(blk) {
+  if (blk.type === "header") {
+    return `<div class="blk">
+      <div class="kicker">${esc(blk.kicker)}</div>
+      <h2 class="card-title">${esc(blk.title)}</h2>
+      <div class="title-rule"></div>
+    </div>`;
+  }
+  if (blk.type === "beforeAfter") {
+    return `<div class="blk ba-strip">
+      <div class="ba-row"><span class="ba-tag ba-before">Before:</span>${esc(blk.before)}</div>
+      <div class="ba-row"><span class="ba-tag ba-after">After:</span>${esc(blk.after)}</div>
+    </div>`;
+  }
+  if (blk.type === "eligibility") {
+    const pills = blk.tags.map(t => {
+      const icon = t.status === "pass" ? "✓" : (t.status === "warn" ? "◐" : "✕");
+      return `<span class="elig-pill elig-${esc(t.status)}">${icon} ${esc(t.label)}</span>`;
+    }).join("");
+    return `<div class="blk elig-bar">${pills}</div>`;
+  }
+  if (blk.type === "prose") {
+    return `<div class="blk prose">${esc(blk.text)}</div>`;
+  }
+  if (blk.type === "svg") {
+    return `<div class="blk svg-wrap">${blk.svg}</div>`;
+  }
+  if (blk.type === "table") {
+    const ths = blk.headers.map(h => `<th>${esc(h)}</th>`).join("");
+    const trs = blk.rows.map(r => {
+      const tds = r.map(c => {
+        const up = String(c).toUpperCase();
+        let cls = "";
+        if (up.startsWith("ELIGIBLE")) cls = " class=\"cell-pass\"";
+        else if (up.startsWith("NOT ELIGIBLE")) cls = " class=\"cell-fail\"";
+        return `<td${cls}>${esc(c)}</td>`;
+      }).join("");
+      return `<tr>${tds}</tr>`;
+    }).join("");
+    return `<div class="blk tbl-wrap"><table class="data-tbl"><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div>`;
+  }
+  if (blk.type === "script") {
+    const cid = registerCopy(blk.text);
+    return `<div class="blk script-box">
+      <div class="script-head">
+        <span class="script-label">${esc(blk.label)}</span>
+        <button class="copy-btn" data-copy-id="${cid}">${esc(blk.btnText || "Copy Script")}</button>
+      </div>
+      <div class="script-body">${esc(blk.text)}</div>
+    </div>`;
+  }
+  if (blk.type === "trap") {
+    return `<div class="blk trap-box">
+      <div class="trap-title">⚠ ${esc(blk.title)}</div>
+      <div class="trap-text">${esc(blk.text)}</div>
+    </div>`;
+  }
+  if (blk.type === "note") {
+    return `<div class="blk note-box">
+      <div class="note-title">${esc(blk.title)}</div>
+      <div class="note-text">${esc(blk.text)}</div>
+    </div>`;
+  }
+  if (blk.type === "checklist") {
+    const copyPayload = blk.title + "\n" + blk.items.map((x, i) => `${i + 1}. ${x}`).join("\n");
+    const cid = registerCopy(copyPayload);
+    const lis = blk.items.map(x => `<li><span class="chk-dot">✓</span><span>${esc(x)}</span></li>`).join("");
+    return `<div class="blk stack-box">
+      <div class="stack-head">
+        <span class="stack-title">${esc(blk.title)}</span>
+        <button class="copy-btn" data-copy-id="${cid}">Copy Checklist</button>
+      </div>
+      <ul class="stack-list">${lis}</ul>
+    </div>`;
+  }
+  if (blk.type === "stack") {
+    const copyPayload = blk.title + "\n" + blk.steps.join("\n");
+    const cid = registerCopy(copyPayload);
+    const lis = blk.steps.map(x => `<li><span class="chk-dot">▸</span><span>${esc(x)}</span></li>`).join("");
+    return `<div class="blk stack-box">
+      <div class="stack-head">
+        <span class="stack-title">${esc(blk.title)}</span>
+        <button class="copy-btn" data-copy-id="${cid}">Copy Stack</button>
+      </div>
+      <ul class="stack-list">${lis}</ul>
+    </div>`;
+  }
+  if (blk.type === "routes") {
+    const cards = blk.items.map(it =>
+      `<button class="route-card" data-jump-sec="${esc(it.target)}">
+        <div class="route-lbl">${esc(it.label)} →</div>
+        <div class="route-desc">${esc(it.desc)}</div>
+      </button>`
+    ).join("");
+    return `<div class="blk">
+      <div class="kicker" style="margin-bottom:0.4em">${esc(blk.title)}</div>
+      <div class="routes-grid">${cards}</div>
+    </div>`;
+  }
+  if (blk.type === "tocItem") {
+    if (blk.isHeader) {
+      return `<div class="toc-engine-hdr">${esc(blk.label)}</div>`;
+    }
+    return `<button class="toc-row" data-jump-sec="${esc(blk.target)}">
+      <span>${esc(blk.label)}</span>
+      <span class="toc-pg" data-toc-pg="${esc(blk.target)}">…</span>
+    </button>`;
+  }
+  return "";
+}
+
+function blockPlainText(blk) {
+  if (!blk) return "";
+  const parts = [];
+  ["kicker","title","before","after","text","label"].forEach(k => { if (blk[k]) parts.push(blk[k]); });
+  if (blk.tags) parts.push(blk.tags.map(t => t.label).join(" "));
+  if (blk.items) parts.push(blk.items.map(i => typeof i === "string" ? i : (i.label + " " + i.desc)).join(" "));
+  if (blk.steps) parts.push(blk.steps.join(" "));
+  if (blk.rows) parts.push(blk.rows.map(r => r.join(" ")).join(" "));
+  return parts.join(" ");
+}
+
+// ================= DYNAMIC ZERO-SCROLL REFLOW ENGINE =================
+function isTwoPageSpread() {
+  if (STATE.spreadMode === "2") return window.innerWidth >= 600;
+  if (STATE.spreadMode === "1") return false;
+  return window.innerWidth >= 768;
+}
+
+function getPageMetrics() {
+  const stage = document.getElementById("stage-wrap");
+  const twoPage = isTwoPageSpread();
+  const stageRect = stage.getBoundingClientRect();
+  const padX = window.innerWidth >= 768 ? 40 : 20;
+  const padY = window.innerWidth >= 768 ? 28 : 20;
+  const maxSpreadW = twoPage ? 1120 : 560;
+  const spreadW = Math.min(maxSpreadW, Math.max(280, stageRect.width - padX));
+  const sheetW = twoPage ? (spreadW / 2) : spreadW;
+  const sheetPadX = window.innerWidth >= 768 ? 56 : 36;
+  const sheetPadY = window.innerWidth >= 768 ? 32 : 24;
+  const footerAndGap = 32;
+  const bodyW = Math.max(220, sheetW - sheetPadX - 2);
+  const bodyH = Math.max(240, stageRect.height - padY - sheetPadY - footerAndGap - 6);
+  return { bodyW, bodyH, twoPage };
+}
+
+function paginateBook() {
+  const { bodyW, bodyH } = getPageMetrics();
+  const sandbox = document.getElementById("measure-sandbox");
+  sandbox.style.width = bodyW + "px";
+  sandbox.innerHTML = "";
+
+  COPY_REGISTRY = [];
+  LIVE_PAGES = [];
+  SECTION_PAGE_MAP = {};
+  SEARCH_INDEX = [];
+
+  // Build TOC blocks dynamically from real card sections
+  const tocBlocks = [{ type: "header", kicker: "INTERACTIVE TABLE OF CONTENTS", title: "The 4 Growth Engines & Desk Toolkit" }];
+  let lastEng = "";
+  BOOK.sections.forEach(sec => {
+    if (sec.type === "card") {
+      if (sec.engine !== lastEng) {
+        tocBlocks.push({ type: "tocItem", isHeader: true, label: sec.engine });
+        lastEng = sec.engine;
+      }
+      tocBlocks.push({ type: "tocItem", isHeader: false, label: sec.title, target: sec.id });
+    }
+  });
+
+  function measureHTML(html) {
+    sandbox.innerHTML = html;
+    return sandbox.offsetHeight;
+  }
+
+  BOOK.sections.forEach(sec => {
+    if (sec.type === "cover") {
+      SECTION_PAGE_MAP[sec.id] = LIVE_PAGES.length + 1;
+      LIVE_PAGES.push({
+        secId: sec.id,
+        title: sec.title,
+        isCover: true,
+        html: `<div class="cover-view">
+          <div class="cover-img-frame">
+            <img src="${COVER_URI}" alt="The MSME Growth Playbook cover by Raghav B Joshi">
+          </div>
+          <div class="cover-meta">
+            <span class="edition-badge">Edition ${READER_VERSION} • Free</span>
+            <div class="cover-author">By Raghav B Joshi</div>
+            <button class="start-btn" id="btn-start-reading">Open Playbook →</button>
+          </div>
+        </div>`
+      });
+      return;
+    }
+
+    const rawBlocks = sec.type === "toc"
+      ? tocBlocks
+      : [{ type: "header", kicker: sec.kicker, title: sec.title }, ...(sec.blocks || [])];
+
+    SECTION_PAGE_MAP[sec.id] = LIVE_PAGES.length + 1;
+
+    let currentHTML = "";
+    let pageChunkIndex = 0;
+    let currentTexts = [];
+
+    const contHeader = () => `<div class="cont-bar"><span>${esc(sec.kicker)} • CONTINUED</span><span>${esc(sec.engine)}</span></div>`;
+
+    rawBlocks.forEach(blk => {
+      const blkHTML = renderBlockHTML(blk);
+      const blkTxt = blockPlainText(blk);
+      const prefix = pageChunkIndex > 0 ? contHeader() : "";
+      const candidate = (currentHTML ? currentHTML : prefix) + blkHTML;
+      const h = measureHTML(candidate);
+
+      if (currentHTML && h > bodyH) {
+        // Flush current page
+        const pgNum = LIVE_PAGES.length + 1;
+        LIVE_PAGES.push({ secId: sec.id, title: sec.title, engine: sec.engine, html: currentHTML });
+        if (sec.type !== "toc") {
+          SEARCH_INDEX.push({ page: pgNum, title: sec.title, engine: sec.engine, text: currentTexts.join(" ") });
+        }
+        pageChunkIndex += 1;
+        currentHTML = contHeader() + blkHTML;
+        currentTexts = [blkTxt];
+      } else {
+        currentHTML = candidate;
+        currentTexts.push(blkTxt);
+      }
+    });
+
+    if (currentHTML) {
+      const pgNum = LIVE_PAGES.length + 1;
+      LIVE_PAGES.push({ secId: sec.id, title: sec.title, engine: sec.engine, html: currentHTML });
+      if (sec.type !== "toc") {
+        SEARCH_INDEX.push({ page: pgNum, title: sec.title, engine: sec.engine, text: currentTexts.join(" ") });
+      }
+    }
+  });
+
+  // Patch live page numbers into TOC pages
+  LIVE_PAGES.forEach(p => {
+    if (p.secId === "toc") {
+      p.html = p.html.replace(/data-toc-pg="([^"]+)">…<\/span>/g, (m, secId) => {
+        return `data-toc-pg="${secId}">p. ${SECTION_PAGE_MAP[secId] || 1}</span>`;
+      });
+    }
+  });
+
+  sandbox.innerHTML = "";
+  if (STATE.currentPage > LIVE_PAGES.length) STATE.currentPage = LIVE_PAGES.length;
+  if (STATE.currentPage < 1) STATE.currentPage = 1;
+  renderCurrentSpread();
+  saveState();
+}
+
+// ================= SPREAD RENDERING =================
+function normalizePageForSpread(pg) {
+  const twoPage = isTwoPageSpread();
+  if (!twoPage) return Math.max(1, Math.min(LIVE_PAGES.length, pg));
+  // Cover is always Page 1 solo or paired neatly: let Page 1+2, 3+4...
+  const clamped = Math.max(1, Math.min(LIVE_PAGES.length, pg));
+  return clamped % 2 === 0 ? clamped - 1 : clamped;
+}
+
+function buildSheetHTML(pgIndex) {
+  if (pgIndex < 1 || pgIndex > LIVE_PAGES.length) {
+    return `<section class="page-sheet empty-right"><span>End of Edition • V-Books</span></section>`;
+  }
+  const pg = LIVE_PAGES[pgIndex - 1];
+  const isBm = STATE.bookmarks.includes(pgIndex);
+  const footerLeft = pg.isCover ? `V-Books • Edition ${READER_VERSION}` : `Created by Raghav B Joshi • ${READER_VERSION}`;
+  const footerRight = `${pgIndex} / ${LIVE_PAGES.length}`;
+  return `<section class="page-sheet${isBm ? " has-bookmark" : ""}" data-pg="${pgIndex}">
+    <div class="silk-ribbon" aria-hidden="true"></div>
+    <div class="page-body">${pg.html}</div>
+    <div class="page-footer">
+      <span>${esc(footerLeft)}</span>
+      <span>${esc(footerRight)}</span>
+    </div>
+  </section>`;
+}
+
+function renderCurrentSpread() {
+  const twoPage = isTwoPageSpread();
+  const spread = document.getElementById("book-spread");
+  spread.classList.toggle("is-two-page", twoPage);
+
+  const startPg = normalizePageForSpread(STATE.currentPage);
+  STATE.currentPage = startPg;
+
+  if (twoPage) {
+    spread.innerHTML = buildSheetHTML(startPg) + buildSheetHTML(startPg + 1);
+  } else {
+    spread.innerHTML = buildSheetHTML(startPg);
+  }
+
+  // Update controls
+  const total = LIVE_PAGES.length;
+  const slider = document.getElementById("page-slider");
+  slider.max = total;
+  slider.value = startPg;
+
+  const counter = document.getElementById("page-counter");
+  if (twoPage && startPg + 1 <= total) {
+    counter.textContent = `Pages ${startPg}–${startPg + 1} of ${total}`;
+  } else {
+    counter.textContent = `Page ${startPg} of ${total}`;
+  }
+
+  const atStart = startPg <= 1;
+  const atEnd = twoPage ? (startPg + 1 >= total) : (startPg >= total);
+  document.getElementById("btn-prev").disabled = atStart;
+  document.getElementById("btn-next").disabled = atEnd;
+  document.getElementById("edge-prev").disabled = atStart;
+  document.getElementById("edge-next").disabled = atEnd;
+
+  const bmBtn = document.getElementById("btn-bookmark");
+  const isBookmarked = STATE.bookmarks.includes(startPg) || (twoPage && STATE.bookmarks.includes(startPg + 1));
+  bmBtn.classList.toggle("bookmarked", isBookmarked);
+
+  // Sync URL query param quietly
+  try {
+    const url = new URL(window.location.href);
+    url.searchParams.set("page", String(startPg));
+    window.history.replaceState(null, "", url.toString());
+  } catch (e) {}
+
+  saveState();
+}
+
+function goPage(pg) {
+  const clamped = Math.max(1, Math.min(LIVE_PAGES.length, pg));
+  STATE.currentPage = clamped;
+  renderCurrentSpread();
+}
+
+function stepPage(dir) {
+  const step = isTwoPageSpread() ? 2 : 1;
+  goPage(STATE.currentPage + dir * step);
+}
+
+function jumpToSection(secId) {
+  const targetPg = SECTION_PAGE_MAP[secId];
+  if (targetPg) goPage(targetPg);
+}
+
+// ================= COMFORT SETTINGS =================
+function applyComfort() {
+  document.documentElement.setAttribute("data-theme", STATE.theme);
+  document.documentElement.style.setProperty("--font-scale", String(STATE.fontSize / 100));
+  document.getElementById("warm-overlay").style.background = `rgba(255, 162, 54, ${(STATE.warmLight * 0.0085).toFixed(4)})`;
+  document.getElementById("dim-overlay").style.background = `rgba(0, 0, 0, ${((100 - STATE.dimmer) * 0.01).toFixed(3)})`;
+
+  document.getElementById("rng-font").value = STATE.fontSize;
+  document.getElementById("lbl-font").textContent = STATE.fontSize + "%";
+  document.getElementById("rng-warm").value = STATE.warmLight;
+  document.getElementById("lbl-warm").textContent = String(STATE.warmLight);
+  document.getElementById("rng-dim").value = STATE.dimmer;
+  document.getElementById("lbl-dim").textContent = STATE.dimmer + "%";
+
+  document.querySelectorAll("[data-theme-val]").forEach(b => {
+    b.classList.toggle("active", b.getAttribute("data-theme-val") === STATE.theme);
+  });
+  document.querySelectorAll("[data-spread-val]").forEach(b => {
+    b.classList.toggle("active", b.getAttribute("data-spread-val") === STATE.spreadMode);
+  });
+}
+
+// ================= MODALS (TOC, BOOKMARKS, SEARCH, AA) =================
+function openModal(id) { document.getElementById(id).classList.add("open"); }
+function closeModal(id) { document.getElementById(id).classList.remove("open"); }
+
+let tocMode = "all";
+function renderTOCModal() {
+  const box = document.getElementById("toc-modal-list");
+  document.getElementById("tab-toc-all").classList.toggle("active", tocMode === "all");
+  document.getElementById("tab-toc-bm").classList.toggle("active", tocMode === "bm");
+
+  if (tocMode === "bm") {
+    if (!STATE.bookmarks.length) {
+      box.innerHTML = `<p style="font-size:13px;color:var(--muted);padding:14px 2px;">No bookmarks yet. Tap the 🔖 ribbon button on any page to save it here.</p>`;
+      return;
+    }
+    const sorted = [...STATE.bookmarks].sort((a, b) => a - b);
+    box.innerHTML = sorted.map(pg => {
+      const pObj = LIVE_PAGES[pg - 1];
+      const lbl = pObj ? pObj.title : `Page ${pg}`;
+      return `<button class="toc-row" data-jump-pg="${pg}"><span>🔖 ${esc(lbl)}</span><span class="toc-pg">p. ${pg}</span></button>`;
+    }).join("");
+    return;
+  }
+
+  let html = "";
+  let lastEng = "";
+  BOOK.sections.forEach(sec => {
+    if (sec.engine !== lastEng) {
+      html += `<div class="toc-engine-hdr">${esc(sec.engine)}</div>`;
+      lastEng = sec.engine;
+    }
+    const pg = SECTION_PAGE_MAP[sec.id] || 1;
+    html += `<button class="toc-row" data-jump-sec="${esc(sec.id)}"><span>${esc(sec.title)}</span><span class="toc-pg">p. ${pg}</span></button>`;
+  });
+  box.innerHTML = html;
+}
+
+function runSearch(q) {
+  const box = document.getElementById("search-results");
+  const term = q.trim().toLowerCase();
+  if (!term) {
+    box.innerHTML = `<p style="font-size:12.5px;color:var(--muted);">Search across all 10 chapters, 2026 MSME limits, eligibility tables, invoice clauses, and WhatsApp scripts.</p>`;
+    return;
+  }
+  const hits = SEARCH_INDEX.filter(item =>
+    item.title.toLowerCase().includes(term) ||
+    item.text.toLowerCase().includes(term) ||
+    (item.engine && item.engine.toLowerCase().includes(term))
+  ).slice(0, 25);
+
+  if (!hits.length) {
+    box.innerHTML = `<p style="font-size:13px;color:var(--muted);">No matches found for "${esc(q)}".</p>`;
+    return;
+  }
+  box.innerHTML = hits.map(h => {
+    const idx = h.text.toLowerCase().indexOf(term);
+    let snip = h.text.slice(0, 125);
+    if (idx > 25) snip = "…" + h.text.slice(Math.max(0, idx - 35), idx + 95) + "…";
+    else if (h.text.length > 125) snip += "…";
+    return `<button class="search-item" data-jump-pg="${h.page}">
+      <div class="search-item-title">${esc(h.title)}</div>
+      <div class="search-item-snip">${esc(snip)}</div>
+      <div class="search-item-pg">${esc(h.engine || "")} • Page ${h.page}</div>
+    </button>`;
+  }).join("");
+}
+
+// ================= EVENT WIRING =================
+document.addEventListener("click", (e) => {
+  const copyBtn = e.target.closest("[data-copy-id]");
+  if (copyBtn) {
+    const cid = Number(copyBtn.getAttribute("data-copy-id"));
+    if (COPY_REGISTRY[cid] != null) copyText(COPY_REGISTRY[cid]);
+    return;
+  }
+  const jumpSec = e.target.closest("[data-jump-sec]");
+  if (jumpSec) {
+    jumpToSection(jumpSec.getAttribute("data-jump-sec"));
+    closeModal("modal-toc");
+    return;
+  }
+  const jumpPg = e.target.closest("[data-jump-pg]");
+  if (jumpPg) {
+    goPage(Number(jumpPg.getAttribute("data-jump-pg")));
+    closeModal("modal-toc");
+    closeModal("modal-search");
+    return;
+  }
+  if (e.target.id === "btn-start-reading") {
+    jumpToSection("intro");
+    return;
+  }
+  const closeBtn = e.target.closest("[data-close]");
+  if (closeBtn) {
+    closeModal(closeBtn.getAttribute("data-close"));
+    return;
+  }
+  if (e.target.classList.contains("modal-backdrop")) {
+    e.target.classList.remove("open");
+  }
+});
+
+document.getElementById("btn-prev").addEventListener("click", () => stepPage(-1));
+document.getElementById("btn-next").addEventListener("click", () => stepPage(1));
+document.getElementById("edge-prev").addEventListener("click", () => stepPage(-1));
+document.getElementById("edge-next").addEventListener("click", () => stepPage(1));
+
+document.getElementById("page-slider").addEventListener("input", (e) => {
+  goPage(Number(e.target.value));
+});
+
+document.getElementById("btn-toc").addEventListener("click", () => {
+  renderTOCModal();
+  openModal("modal-toc");
+});
+document.getElementById("tab-toc-all").addEventListener("click", () => { tocMode = "all"; renderTOCModal(); });
+document.getElementById("tab-toc-bm").addEventListener("click", () => { tocMode = "bm"; renderTOCModal(); });
+
+document.getElementById("btn-search").addEventListener("click", () => {
+  openModal("modal-search");
+  const inp = document.getElementById("search-input");
+  runSearch(inp.value);
+  setTimeout(() => inp.focus(), 60);
+});
+document.getElementById("search-input").addEventListener("input", (e) => runSearch(e.target.value));
+
+document.getElementById("btn-aa").addEventListener("click", () => openModal("modal-aa"));
+
+document.getElementById("btn-bookmark").addEventListener("click", () => {
+  const pg = STATE.currentPage;
+  const idx = STATE.bookmarks.indexOf(pg);
+  if (idx >= 0) {
+    STATE.bookmarks.splice(idx, 1);
+    showToast(`Bookmark removed (Page ${pg})`);
+  } else {
+    STATE.bookmarks.push(pg);
+    showToast(`Bookmarked Page ${pg}`);
+  }
+  renderCurrentSpread();
+});
+
+document.querySelectorAll("[data-theme-val]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    STATE.theme = btn.getAttribute("data-theme-val");
+    STATE.themeExplicit = true;
+    applyComfort();
+    saveState();
+  });
+});
+
+document.querySelectorAll("[data-spread-val]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    STATE.spreadMode = btn.getAttribute("data-spread-val");
+    applyComfort();
+    paginateBook();
+  });
+});
+
+let reflowTimer = null;
+document.getElementById("rng-font").addEventListener("input", (e) => {
+  STATE.fontSize = Number(e.target.value);
+  applyComfort();
+  clearTimeout(reflowTimer);
+  reflowTimer = setTimeout(() => paginateBook(), 110);
+});
+
+document.getElementById("rng-warm").addEventListener("input", (e) => {
+  STATE.warmLight = Number(e.target.value);
+  applyComfort();
+  saveState();
+});
+
+document.getElementById("rng-dim").addEventListener("input", (e) => {
+  STATE.dimmer = Number(e.target.value);
+  applyComfort();
+  saveState();
+});
+
+// Keyboard & Touch Swipe Navigation
+document.addEventListener("keydown", (e) => {
+  if (document.querySelector(".modal-backdrop.open")) {
+    if (e.key === "Escape") document.querySelectorAll(".modal-backdrop.open").forEach(m => m.classList.remove("open"));
+    return;
+  }
+  if (e.key === "ArrowRight" || e.key === "PageDown") stepPage(1);
+  if (e.key === "ArrowLeft" || e.key === "PageUp") stepPage(-1);
+});
+
+let touchStartX = 0, touchStartY = 0;
+const spreadEl = document.getElementById("book-spread");
+spreadEl.addEventListener("touchstart", (e) => {
+  if (e.touches.length !== 1) return;
+  touchStartX = e.touches[0].clientX;
+  touchStartY = e.touches[0].clientY;
+}, { passive: true });
+spreadEl.addEventListener("touchend", (e) => {
+  if (!e.changedTouches.length) return;
+  const dx = e.changedTouches[0].clientX - touchStartX;
+  const dy = e.changedTouches[0].clientY - touchStartY;
+  if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+    if (dx < 0) stepPage(1);
+    else stepPage(-1);
+  }
+}, { passive: true });
+
+let resizeTimer = null;
+window.addEventListener("resize", () => {
+  clearTimeout(resizeTimer);
+  resizeTimer = setTimeout(() => paginateBook(), 140);
+});
+
+// ================= BOOT =================
+function bootReader() {
+  applyComfort();
+  // Support ?page= deep-link
+  try {
+    const p = Number(new URLSearchParams(window.location.search).get("page"));
+    if (p && p >= 1) STATE.currentPage = p;
+  } catch (e) {}
+
+  const finishInit = () => {
+    paginateBook();
+  };
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(finishInit).catch(finishInit);
+  } else {
+    finishInit();
+  }
+}
+
+bootReader();
+</script>
+</body>
+</html>
