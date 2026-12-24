@@ -73,6 +73,30 @@
         "Business",
         "Automation"
       ]
+    },
+    {
+      "id": "zero-to-crore-ngo",
+      "title": "The Zero-to-Crore NGO Playbook",
+      "subtitle": "A Layman Founder's Step-by-Step Guide to Building a Multi-Crore NGO Using CSR, Government Grants & Modern 2026 Systems",
+      "author": "Raghav B Joshi",
+      "category": "Business & Sales Playbooks",
+      "pages": 210,
+      "featured": false,
+      "badge": "Free • 210-Page Flagship",
+      "cover": "covers/zero-to-crore-ngo.jpg",
+      "url": "books/zero-to-crore-ngo/index.html",
+      "storageKey": "vbooks_zero_to_crore_ngo_v1",
+      "isLocked": false,
+      "price": 0,
+      "pin": "",
+      "purchaseUrl": "",
+      "tags": [
+        "NGO",
+        "CSR",
+        "Government Grants",
+        "SEBI SSE",
+        "2026 Policy"
+      ]
     }
   ],
   "categories": [
