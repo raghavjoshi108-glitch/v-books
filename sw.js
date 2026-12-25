@@ -1,4 +1,4 @@
-const CACHE_NAME = "vbooks-v2.2";
+const CACHE_NAME = "vbooks-v2.3";
 const CORE = ["./", "./index.html", "./config.js", "./books.json", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {

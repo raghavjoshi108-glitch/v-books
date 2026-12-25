@@ -97,6 +97,30 @@
         "SEBI SSE",
         "2026 Policy"
       ]
+    },
+    {
+      "id": "sage-of-samudrika",
+      "title": "The Sage of Samudrika",
+      "subtitle": "Ancient Wisdom Meets Modern Science — Illustrated Head-to-Toe Guide & 100-Sign Atlas",
+      "author": "Raghav B Joshi",
+      "category": "Practical Life & Wisdom",
+      "pages": 160,
+      "featured": false,
+      "badge": "Free • Illustrated Atlas",
+      "cover": "covers/sage-of-samudrika.jpg",
+      "url": "books/sage-of-samudrika/index.html",
+      "storageKey": "vbooks_sage_of_samudrika_v1",
+      "isLocked": false,
+      "price": 0,
+      "pin": "",
+      "purchaseUrl": "",
+      "tags": [
+        "Samudrika",
+        "Wisdom",
+        "Science",
+        "Vitality",
+        "Palmistry"
+      ]
     }
   ],
   "categories": [
