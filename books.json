@@ -82,7 +82,7 @@
       "category": "Business & Sales Playbooks",
       "pages": 210,
       "featured": false,
-      "badge": "Free • 210-Page Flagship",
+      "badge": "Free • 2026 Edition",
       "cover": "covers/zero-to-crore-ngo.jpg",
       "url": "books/zero-to-crore-ngo/index.html",
       "storageKey": "vbooks_zero_to_crore_ngo_v1",
@@ -94,19 +94,19 @@
         "NGO",
         "CSR",
         "Government Grants",
-        "SEBI SSE",
-        "2026 Policy"
+        "2026 Policy",
+        "Playbook"
       ]
     },
     {
       "id": "sage-of-samudrika",
       "title": "The Sage of Samudrika",
-      "subtitle": "Ancient Wisdom Meets Modern Science — Illustrated Head-to-Toe Guide & 100-Sign Atlas",
+      "subtitle": "Ancient Wisdom Meets Modern Science — An Illustrated Guide to Body, Face, Hands, Gait & Vitality",
       "author": "Raghav B Joshi",
       "category": "Practical Life & Wisdom",
       "pages": 160,
       "featured": false,
-      "badge": "Free • Illustrated Atlas",
+      "badge": "Free • Illustrated",
       "cover": "covers/sage-of-samudrika.jpg",
       "url": "books/sage-of-samudrika/index.html",
       "storageKey": "vbooks_sage_of_samudrika_v1",
@@ -115,11 +115,35 @@
       "pin": "",
       "purchaseUrl": "",
       "tags": [
-        "Samudrika",
-        "Wisdom",
-        "Science",
+        "Samudrika Shastra",
+        "Body Reading",
+        "Palmistry",
         "Vitality",
-        "Palmistry"
+        "Illustrated"
+      ]
+    },
+    {
+      "id": "living-bhagavad-gita",
+      "title": "The Living Bhagavad Gita",
+      "subtitle": "Illustrated Trilingual Edition — Sanskrit, Kannada & English Wisdom Quotes for Modern Life",
+      "author": "Raghav B Joshi",
+      "category": "Practical Life & Wisdom",
+      "pages": 66,
+      "featured": false,
+      "badge": "Free • Illustrated",
+      "cover": "covers/living-bhagavad-gita.jpg",
+      "url": "books/living-bhagavad-gita/index.html",
+      "storageKey": "vbooks_living_bhagavad_gita_v1",
+      "isLocked": false,
+      "price": 0,
+      "pin": "",
+      "purchaseUrl": "",
+      "tags": [
+        "Bhagavad Gita",
+        "Sanskrit",
+        "Kannada",
+        "Wisdom",
+        "Illustrated"
       ]
     }
   ],
