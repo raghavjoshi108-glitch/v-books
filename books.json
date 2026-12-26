@@ -145,6 +145,30 @@
         "Wisdom",
         "Illustrated"
       ]
+    },
+    {
+      "id": "illustrated-kama-sutra",
+      "title": "The Illustrated Kama Sutra",
+      "subtitle": "Vatsyayana's 200-Page Full-Color Visual Study Edition — Sanskrit, Kannada & English on Love, Culture & Harmony",
+      "author": "Raghav B Joshi",
+      "category": "Practical Life & Wisdom",
+      "pages": 200,
+      "featured": false,
+      "badge": "Free • 200p Visual",
+      "cover": "covers/illustrated-kama-sutra.jpg",
+      "url": "books/illustrated-kama-sutra/index.html",
+      "storageKey": "vbooks_illustrated_kama_sutra_v1",
+      "isLocked": false,
+      "price": 0,
+      "pin": "",
+      "purchaseUrl": "",
+      "tags": [
+        "Kama Sutra",
+        "Vatsyayana",
+        "Sanskrit",
+        "Kannada",
+        "Illustrated"
+      ]
     }
   ],
   "categories": [
